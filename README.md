@@ -15,7 +15,7 @@ Replace `<repository-url>` with the GitHub URL and `<repository-name>` with the 
 
 ```bash
 git clone https://github.com/JackLee-NLP/probe-value
-cd probe-value
+cd probe-value-upload
 conda env create -f environment.yml
 conda activate probe-then-edit
 python -m pip install -e . --no-deps
