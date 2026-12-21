@@ -49,9 +49,18 @@ The command verifies:
 - strict finalization analysis has only the documented Case A saved-posterior defect;
 - Case A's primary Laplace fit, empirical statistics, and Top-3 shortlist reconstruct offline.
 
-Generated validation outputs are written under `results/validation/`. The historical
-`results/final_regression.txt` records an earlier 39-test run; the current release
-adds the frozen complete-fixture regression and passes 63 tests.
+Generated validation outputs are written under `results/validation/`. The
+historical `results/final_regression.txt` records an earlier run with 39 tests
+passed; its source commit is not recorded in the supplied artifact. The current
+source snapshot was checked on 2026-12-21: `python scripts/verify_release.py`
+completed with `RELEASE CHECK: PASS`, and the regression suite reported 63
+collected, 63 passed, 0 skipped, and 0 failed (`python -m pytest tests -q`, run
+by the verifier). This check used Python 3.12.7. The declared environment in
+`environment.yml` uses Python 3.11, but that Conda environment was unavailable
+for this run, so this is not a claim of verification under the declared release
+environment. The supplied source tree contains no `.git` metadata; neither the
+current release commit hash nor the historical 39-test source commit can be
+recovered from this artifact.
 
 ## 3. Strict finalization evidence
 
