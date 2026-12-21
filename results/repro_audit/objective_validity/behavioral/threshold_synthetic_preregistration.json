@@ -1,0 +1,16 @@
+{
+  "version": "threshold-lookahead-synthetic-v1",
+  "planner_under_test": "probe_then_edit.planner.Horizon2Planner",
+  "seed": 67,
+  "outer_samples": 8,
+  "inner_samples": 8,
+  "pass_criteria": [
+    "high_information_low_cost_probe",
+    "zero_information_probe",
+    "excessive_probe_opportunity_cost",
+    "observation_changes_best_edit",
+    "observation_does_not_change_ranking",
+    "threshold_lookahead_differs_from_threshold_myopic"
+  ],
+  "specification_sha256": "b85b3c97b643dea69b4af9b4dffb253410c2ef7cd468cc9f7be7c854502bf39f"
+}

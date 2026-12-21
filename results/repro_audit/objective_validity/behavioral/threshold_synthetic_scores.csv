@@ -1,0 +1,10 @@
+test,action_name,chosen_action,first_action_cost,remaining_budget,reason
+high_information_low_cost_probe,edit_A,q_pair,20,100,
+high_information_low_cost_probe,edit_B,q_pair,20,100,
+high_information_low_cost_probe,q_pair,q_pair,20,100,
+zero_information_probe,edit_A,edit_A,20,100,
+zero_information_probe,edit_B,edit_A,20,100,
+zero_information_probe,q_pair,edit_A,20,100,
+excessive_probe_opportunity_cost,edit_A,edit_A,20,100,
+excessive_probe_opportunity_cost,edit_B,edit_A,20,100,
+excessive_probe_opportunity_cost,q_pair,edit_A,,,first_action_over_budget

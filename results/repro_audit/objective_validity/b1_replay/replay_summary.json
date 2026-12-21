@@ -1,0 +1,53 @@
+{
+  "fixture": "results\\repro_audit\\phase_b1_fixture_generation\\replay_fixture.json",
+  "fixture_sha256": "3ab6f7219538249fc01df7dc821895261860a9ba924e18edb7dac943e1ecb727",
+  "repetitions_requested": 100,
+  "execution_mode": "literal",
+  "acceptance": {
+    "n_complete_100": true,
+    "n_search_only_0": true,
+    "n_incomplete_0": true,
+    "unique_terminal_prompts_1": true,
+    "unique_action_sequences_1": true,
+    "local_terminal_determinism": true,
+    "local_action_determinism": true
+  },
+  "acceptance_passed": true,
+  "episodes": [
+    {
+      "episode_id": "phase_b1_fixture_greedy_s67",
+      "planner": "greedy",
+      "seed": 67,
+      "n_trials": 100,
+      "n_complete": 100,
+      "n_search_only": 0,
+      "n_incomplete": 0,
+      "unique_terminal_prompts": [
+        "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7"
+      ],
+      "unique_action_sequences": [
+        [
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V",
+          "edit_V"
+        ]
+      ],
+      "local_terminal_determinism": true,
+      "local_action_determinism": true,
+      "note": "Search-only replay does not establish terminal determinism."
+    }
+  ]
+}

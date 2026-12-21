@@ -1,0 +1,11 @@
+{
+  "captured_at": "2026-11-18T06:45:07.522562+00:00",
+  "git_commit": "unverifiable from historical artifacts",
+  "git_diff_hash": "unverifiable from historical artifacts",
+  "python": "3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]",
+  "note": "Audit-environment identity only; not imputed into historical artifacts.",
+  "fixture_code_hash": "c8bff33881711573f0678faab3aba40a6aa139dffa9d4625963fe4da75ba42a7",
+  "fixture_source": "C:\\Users\\User\\Downloads\\Kelvin So 2024 FDS Prompting\\probe-then-edit\\src\\probe_then_edit\\repro_audit\\threshold_synthetic.py",
+  "test_spec_hash": "b85b3c97b643dea69b4af9b4dffb253410c2ef7cd468cc9f7be7c854502bf39f",
+  "protocol_hash": "eeeccfd735c23316f981b2d37edf475898de8811d374ad5655a8cee95151f40a"
+}

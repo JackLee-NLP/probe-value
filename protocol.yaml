@@ -1,0 +1,15 @@
+protocol_version: v3
+method: probe_then_edit_lookahead
+budget: {adaptive_budget_B: 400, burn_in: 80, search_allowance: 320, common_selection_allowance: 60, total_target_evaluation_ceiling_per_policy: 460}
+planner: {outer_samples: 10, inner_samples: 10, batch_size: 20}
+shortlist: {k: 3, minimum_evaluations_per_prompt: 20, slice_size: 20}
+belief_model:
+  prior_sd: 2.0
+  condition_number_max: 1.0e+8
+  includes_example_difficulty: true
+  example_difficulty_parameterization: fixed_effect_covariate
+  allowed_interactions: ["F:R"]
+v0: {min_empirical_evals: 20, prefer_empirical_when_available: true}
+seeds: {run: [11, 23, 37], mcmc: 4103, d_select_slice: 90210, subset: 1729, outcome_disruption: 611}
+mcmc: {chains: 4, warmup: 1000, draws_per_chain: 2000, target_accept: 0.9, max_treedepth: 12, rhat_lt: 1.01, ess_bulk_gt: 400, divergence_pct_lt: 1}
+fallback: {cascade: [F1_no_interactions, F2_pooled, F3_greedy], trigger_rate_threshold_pct: 30}

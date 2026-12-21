@@ -1,0 +1,149 @@
+{
+  "status": "INVALID",
+  "expected": {
+    "burn_in": 60,
+    "search_max": 320,
+    "selection": 60,
+    "total_max": 440
+  },
+  "episodes": [
+    {
+      "episode_id": "strict_gsm8k_greedy_s11_d20",
+      "status": "INVALID",
+      "checks": {
+        "budget_60_320_60": true,
+        "adaptive_spent_reconciles": true,
+        "probe_20_per_action": true,
+        "candidate_integrity": true,
+        "evaluation_integrity": true,
+        "finalization_integrity": true,
+        "selection_score_integrity": true,
+        "response_provenance": true,
+        "terminal_utility_reconstructs": true,
+        "source_hashes_present": true,
+        "posterior_evidence_present": false
+      },
+      "burn_in_calls": 60,
+      "policy_controlled_search_calls": 320,
+      "selection_calls": 60,
+      "total_calls": 440,
+      "search_observation_count_including_burn_edits": 380,
+      "adaptive_spent": 380
+    },
+    {
+      "episode_id": "strict_gsm8k_tvoi_s11_d20",
+      "status": "VALID",
+      "checks": {
+        "budget_60_320_60": true,
+        "adaptive_spent_reconciles": true,
+        "probe_20_per_action": true,
+        "candidate_integrity": true,
+        "evaluation_integrity": true,
+        "finalization_integrity": true,
+        "selection_score_integrity": true,
+        "response_provenance": true,
+        "terminal_utility_reconstructs": true,
+        "source_hashes_present": true,
+        "posterior_evidence_present": true
+      },
+      "burn_in_calls": 60,
+      "policy_controlled_search_calls": 320,
+      "selection_calls": 60,
+      "total_calls": 440,
+      "search_observation_count_including_burn_edits": 380,
+      "adaptive_spent": 380
+    },
+    {
+      "episode_id": "strict_ifbench_greedy_s11_d20",
+      "status": "VALID",
+      "checks": {
+        "budget_60_320_60": true,
+        "adaptive_spent_reconciles": true,
+        "probe_20_per_action": true,
+        "candidate_integrity": true,
+        "evaluation_integrity": true,
+        "finalization_integrity": true,
+        "selection_score_integrity": true,
+        "response_provenance": true,
+        "terminal_utility_reconstructs": true,
+        "source_hashes_present": true,
+        "posterior_evidence_present": true
+      },
+      "burn_in_calls": 60,
+      "policy_controlled_search_calls": 320,
+      "selection_calls": 60,
+      "total_calls": 440,
+      "search_observation_count_including_burn_edits": 380,
+      "adaptive_spent": 380
+    },
+    {
+      "episode_id": "strict_ifbench_tvoi_s11_d20",
+      "status": "VALID",
+      "checks": {
+        "budget_60_320_60": true,
+        "adaptive_spent_reconciles": true,
+        "probe_20_per_action": true,
+        "candidate_integrity": true,
+        "evaluation_integrity": true,
+        "finalization_integrity": true,
+        "selection_score_integrity": true,
+        "response_provenance": true,
+        "terminal_utility_reconstructs": true,
+        "source_hashes_present": true,
+        "posterior_evidence_present": true
+      },
+      "burn_in_calls": 60,
+      "policy_controlled_search_calls": 320,
+      "selection_calls": 60,
+      "total_calls": 440,
+      "search_observation_count_including_burn_edits": 380,
+      "adaptive_spent": 380
+    },
+    {
+      "episode_id": "strict_ifbench_greedy_s11_d20",
+      "status": "VALID",
+      "checks": {
+        "budget_60_320_60": true,
+        "adaptive_spent_reconciles": true,
+        "probe_20_per_action": true,
+        "candidate_integrity": true,
+        "evaluation_integrity": true,
+        "finalization_integrity": true,
+        "selection_score_integrity": true,
+        "response_provenance": true,
+        "terminal_utility_reconstructs": true,
+        "source_hashes_present": true,
+        "posterior_evidence_present": true
+      },
+      "burn_in_calls": 60,
+      "policy_controlled_search_calls": 320,
+      "selection_calls": 60,
+      "total_calls": 440,
+      "search_observation_count_including_burn_edits": 380,
+      "adaptive_spent": 380
+    },
+    {
+      "episode_id": "strict_ifbench_tvoi_s11_d20",
+      "status": "VALID",
+      "checks": {
+        "budget_60_320_60": true,
+        "adaptive_spent_reconciles": true,
+        "probe_20_per_action": true,
+        "candidate_integrity": true,
+        "evaluation_integrity": true,
+        "finalization_integrity": true,
+        "selection_score_integrity": true,
+        "response_provenance": true,
+        "terminal_utility_reconstructs": true,
+        "source_hashes_present": true,
+        "posterior_evidence_present": true
+      },
+      "burn_in_calls": 60,
+      "policy_controlled_search_calls": 320,
+      "selection_calls": 60,
+      "total_calls": 440,
+      "search_observation_count_including_burn_edits": 380,
+      "adaptive_spent": 380
+    }
+  ]
+}

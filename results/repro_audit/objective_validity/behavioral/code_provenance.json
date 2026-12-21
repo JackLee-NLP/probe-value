@@ -1,0 +1,9 @@
+{
+  "captured_at": "2026-11-18T06:45:07.522562+00:00",
+  "git_commit": "unverifiable from historical artifacts",
+  "git_diff_hash": "unverifiable from historical artifacts",
+  "python": "3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]",
+  "note": "Audit-environment identity only; not imputed into historical artifacts.",
+  "planner_code_hash": "b521a5ddff13237f54be5afaef2e07323eddd349cc117a2034d34a3a962a5bce",
+  "planner_source": "C:\\Users\\User\\Downloads\\Kelvin So 2024 FDS Prompting\\probe-then-edit\\src\\probe_then_edit\\planner.py"
+}

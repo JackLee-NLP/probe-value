@@ -1,0 +1,15 @@
+{
+  "purpose": "phase_b1_fixture_generation",
+  "task": "gsm8k",
+  "seed": 67,
+  "planner": "greedy",
+  "d_select_size": 20,
+  "trials": 1,
+  "provider": "openai",
+  "fallback": false,
+  "checkpoint_restore": false,
+  "cross_run_cache": false,
+  "workers": 1,
+  "paid_execution": true,
+  "not_a_phase_d_trial": true
+}

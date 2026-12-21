@@ -1,0 +1,234 @@
+{
+  "status": "PASS_WITH_UNVERIFIABLE_PROVIDER_FIELDS",
+  "requested_model": "deepseek/deepseek-v4.1-flash-1017",
+  "returned_model": "unverifiable_not_recorded_by_api_model_patch",
+  "actual_provider": "unverifiable_not_recorded_by_api_model_patch",
+  "provider_fixed": "unverifiable_no_provider_order_in_request_payload",
+  "fallback_disabled": "unverifiable_no_allow_fallbacks_in_request_payload",
+  "temperature": 0.0,
+  "reasoning_configuration": {
+    "enabled": false
+  },
+  "objective_version": "canonical-h2-v1",
+  "objective_formula_hash": "aa3e1d28e6ba8b3de9b5cc127286866646cfcce1c1ef7a5b66ddf2691f643c3c",
+  "task_split_hashes": {
+    "gsm8k": {
+      "D_source": "08a2ccf90d04405dd2c0a271817903d06d59b994a73990a39426ee99969b8787",
+      "D_H1": "3342302e212ecfe61eef9943aa2ee690fc9b5f6f723de58510a575479eb3cc83",
+      "D_search": "9bc188aef10b9e66523d77397f49bf94da6f566a4fe488baa2d8f7e0607dc2d5",
+      "D_select": "573351a165145226216abc61b5e47a7e60be6391aee04b3072de83193cb31d8e",
+      "D_mechanism": "e6ed4046de687bec6d8dd2b8b76623a311c227a35fde0b56fb2091e4ddc82703",
+      "D_test": "3d2e75ebf7b5ab7f4397803caa4fe3b6ec9c6089bfca208598568927160652d1"
+    },
+    "ifbench": {
+      "D_source": "6ca661b8002885f18427acc1b1912501edf81bdc76e7049a6805d2b58c98c429",
+      "D_H1": "94f9890a428a518bbb2667ea541a742f007214a31e7165e6f803c46896f615b3",
+      "D_search": "4c5c5a11b357cc0d021bcc407db93a2cc4fa721c2ab5dc87ade3bca74c1c4859",
+      "D_select": "60d402e94f869d03e9fe89d33ee34096985afcfc4d932e55c914463b322182d1",
+      "D_mechanism": "829c25373ee37bd36873743370944a22fa2c19549208994b0dc346dc41c621fe",
+      "D_test": "ced2d911fb95b607ff8145a589fa9b140cecf80acba8e3cc25dee6469b9f9e32"
+    }
+  },
+  "expected_terminal_denominators": {
+    "gsm8k": 300,
+    "ifbench": 38
+  },
+  "negative_gsm8k_cells": [
+    {
+      "seed": 37,
+      "denominators": [
+        300
+      ]
+    },
+    {
+      "seed": 41,
+      "denominators": [
+        300
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "task": "gsm8k",
+      "seed": 11,
+      "checks": {
+        "requested_model_matches": true,
+        "two_episodes": true,
+        "two_results": true,
+        "h2_objective_version": true,
+        "denominator_matches": true,
+        "cold_start": true
+      },
+      "terminal_denominators": [
+        300
+      ],
+      "returned_model": "unverifiable_not_recorded",
+      "actual_provider": "unverifiable_not_recorded",
+      "system_fingerprint": "unverifiable_not_recorded"
+    },
+    {
+      "task": "gsm8k",
+      "seed": 23,
+      "checks": {
+        "requested_model_matches": true,
+        "two_episodes": true,
+        "two_results": true,
+        "h2_objective_version": true,
+        "denominator_matches": true,
+        "cold_start": true
+      },
+      "terminal_denominators": [
+        300
+      ],
+      "returned_model": "unverifiable_not_recorded",
+      "actual_provider": "unverifiable_not_recorded",
+      "system_fingerprint": "unverifiable_not_recorded"
+    },
+    {
+      "task": "gsm8k",
+      "seed": 37,
+      "checks": {
+        "requested_model_matches": true,
+        "two_episodes": true,
+        "two_results": true,
+        "h2_objective_version": true,
+        "denominator_matches": true,
+        "cold_start": true
+      },
+      "terminal_denominators": [
+        300
+      ],
+      "returned_model": "unverifiable_not_recorded",
+      "actual_provider": "unverifiable_not_recorded",
+      "system_fingerprint": "unverifiable_not_recorded"
+    },
+    {
+      "task": "gsm8k",
+      "seed": 41,
+      "checks": {
+        "requested_model_matches": true,
+        "two_episodes": true,
+        "two_results": true,
+        "h2_objective_version": true,
+        "denominator_matches": true,
+        "cold_start": true
+      },
+      "terminal_denominators": [
+        300
+      ],
+      "returned_model": "unverifiable_not_recorded",
+      "actual_provider": "unverifiable_not_recorded",
+      "system_fingerprint": "unverifiable_not_recorded"
+    },
+    {
+      "task": "gsm8k",
+      "seed": 53,
+      "checks": {
+        "requested_model_matches": true,
+        "two_episodes": true,
+        "two_results": true,
+        "h2_objective_version": true,
+        "denominator_matches": true,
+        "cold_start": true
+      },
+      "terminal_denominators": [
+        300
+      ],
+      "returned_model": "unverifiable_not_recorded",
+      "actual_provider": "unverifiable_not_recorded",
+      "system_fingerprint": "unverifiable_not_recorded"
+    },
+    {
+      "task": "ifbench",
+      "seed": 11,
+      "checks": {
+        "requested_model_matches": true,
+        "two_episodes": true,
+        "two_results": true,
+        "h2_objective_version": true,
+        "denominator_matches": true,
+        "cold_start": true
+      },
+      "terminal_denominators": [
+        38
+      ],
+      "returned_model": "unverifiable_not_recorded",
+      "actual_provider": "unverifiable_not_recorded",
+      "system_fingerprint": "unverifiable_not_recorded"
+    },
+    {
+      "task": "ifbench",
+      "seed": 23,
+      "checks": {
+        "requested_model_matches": true,
+        "two_episodes": true,
+        "two_results": true,
+        "h2_objective_version": true,
+        "denominator_matches": true,
+        "cold_start": true
+      },
+      "terminal_denominators": [
+        38
+      ],
+      "returned_model": "unverifiable_not_recorded",
+      "actual_provider": "unverifiable_not_recorded",
+      "system_fingerprint": "unverifiable_not_recorded"
+    },
+    {
+      "task": "ifbench",
+      "seed": 37,
+      "checks": {
+        "requested_model_matches": true,
+        "two_episodes": true,
+        "two_results": true,
+        "h2_objective_version": true,
+        "denominator_matches": true,
+        "cold_start": true
+      },
+      "terminal_denominators": [
+        38
+      ],
+      "returned_model": "unverifiable_not_recorded",
+      "actual_provider": "unverifiable_not_recorded",
+      "system_fingerprint": "unverifiable_not_recorded"
+    },
+    {
+      "task": "ifbench",
+      "seed": 41,
+      "checks": {
+        "requested_model_matches": true,
+        "two_episodes": true,
+        "two_results": true,
+        "h2_objective_version": true,
+        "denominator_matches": true,
+        "cold_start": true
+      },
+      "terminal_denominators": [
+        38
+      ],
+      "returned_model": "unverifiable_not_recorded",
+      "actual_provider": "unverifiable_not_recorded",
+      "system_fingerprint": "unverifiable_not_recorded"
+    },
+    {
+      "task": "ifbench",
+      "seed": 53,
+      "checks": {
+        "requested_model_matches": true,
+        "two_episodes": true,
+        "two_results": true,
+        "h2_objective_version": true,
+        "denominator_matches": true,
+        "cold_start": true
+      },
+      "terminal_denominators": [
+        38
+      ],
+      "returned_model": "unverifiable_not_recorded",
+      "actual_provider": "unverifiable_not_recorded",
+      "system_fingerprint": "unverifiable_not_recorded"
+    }
+  ],
+  "failures": [],
+  "api_calls_performed": 0
+}

@@ -1,0 +1,99 @@
+{
+  "status": "INVALID",
+  "cases": [
+    {
+      "case": "A",
+      "task": "gsm8k",
+      "model": "openai/gpt-4o-mini",
+      "seed": 11,
+      "trajectory_divergence": true,
+      "posterior_ranking_divergence": true,
+      "shortlist_membership_divergence": false,
+      "terminal_prompt_divergence": false,
+      "incremental_terminal_utility": "0.00",
+      "reproduction": {
+        "greedy": {
+          "original": {
+            "terminal_prompt": "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+            "terminal_utility": "0.54"
+          },
+          "terminal_prompt_reproduced": false,
+          "terminal_utility_reproduced": false,
+          "exact_terminal_reproduction": false
+        },
+        "horizon2": {
+          "original": {
+            "terminal_prompt": "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+            "terminal_utility": "0.54"
+          },
+          "terminal_prompt_reproduced": false,
+          "terminal_utility_reproduced": false,
+          "exact_terminal_reproduction": false
+        }
+      }
+    },
+    {
+      "case": "B",
+      "task": "ifbench",
+      "model": "openai/gpt-4o-mini",
+      "seed": 11,
+      "trajectory_divergence": true,
+      "posterior_ranking_divergence": false,
+      "shortlist_membership_divergence": false,
+      "terminal_prompt_divergence": false,
+      "incremental_terminal_utility": "0E-16",
+      "reproduction": {
+        "greedy": {
+          "original": {
+            "terminal_prompt": "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c",
+            "terminal_utility": "0.3157894736842105"
+          },
+          "terminal_prompt_reproduced": false,
+          "terminal_utility_reproduced": false,
+          "exact_terminal_reproduction": false
+        },
+        "horizon2": {
+          "original": {
+            "terminal_prompt": "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07",
+            "terminal_utility": "0.5526315789473685"
+          },
+          "terminal_prompt_reproduced": true,
+          "terminal_utility_reproduced": false,
+          "exact_terminal_reproduction": false
+        }
+      }
+    },
+    {
+      "case": "C",
+      "task": "ifbench",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "seed": 11,
+      "trajectory_divergence": true,
+      "posterior_ranking_divergence": true,
+      "shortlist_membership_divergence": false,
+      "terminal_prompt_divergence": false,
+      "incremental_terminal_utility": "0E-16",
+      "reproduction": {
+        "greedy": {
+          "original": {
+            "terminal_prompt": "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07",
+            "terminal_utility": "0.6052631578947368"
+          },
+          "terminal_prompt_reproduced": false,
+          "terminal_utility_reproduced": false,
+          "exact_terminal_reproduction": false
+        },
+        "horizon2": {
+          "original": {
+            "terminal_prompt": "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+            "terminal_utility": "0.39473684210526316"
+          },
+          "terminal_prompt_reproduced": true,
+          "terminal_utility_reproduced": false,
+          "exact_terminal_reproduction": false
+        }
+      }
+    }
+  ],
+  "original_results_modified": false
+}

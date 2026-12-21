@@ -1,0 +1,255 @@
+{
+  "status": "PASS",
+  "matched_pairs": 5,
+  "mean_incremental_gain": 0.026315789473684216,
+  "positive_negative_zero": {
+    "positive": 1,
+    "negative": 0,
+    "zero": 4
+  },
+  "terminal_divergence_rate": 0.2,
+  "trajectory_divergence_rate": 1.0,
+  "bootstrap_mean_gain_ci95": [
+    0.0,
+    0.07894736842105264
+  ],
+  "paired_item_changes": [
+    {
+      "seed": 41,
+      "example_id": "219",
+      "greedy_correct": 0,
+      "h2_correct": 1
+    },
+    {
+      "seed": 41,
+      "example_id": "222",
+      "greedy_correct": 1,
+      "h2_correct": 0
+    },
+    {
+      "seed": 41,
+      "example_id": "223",
+      "greedy_correct": 0,
+      "h2_correct": 1
+    },
+    {
+      "seed": 41,
+      "example_id": "26",
+      "greedy_correct": 0,
+      "h2_correct": 1
+    },
+    {
+      "seed": 41,
+      "example_id": "28",
+      "greedy_correct": 1,
+      "h2_correct": 0
+    },
+    {
+      "seed": 41,
+      "example_id": "29",
+      "greedy_correct": 0,
+      "h2_correct": 1
+    },
+    {
+      "seed": 41,
+      "example_id": "180",
+      "greedy_correct": 0,
+      "h2_correct": 1
+    },
+    {
+      "seed": 41,
+      "example_id": "181",
+      "greedy_correct": 0,
+      "h2_correct": 1
+    },
+    {
+      "seed": 41,
+      "example_id": "288",
+      "greedy_correct": 0,
+      "h2_correct": 1
+    },
+    {
+      "seed": 41,
+      "example_id": "172",
+      "greedy_correct": 0,
+      "h2_correct": 1
+    },
+    {
+      "seed": 41,
+      "example_id": "173",
+      "greedy_correct": 1,
+      "h2_correct": 0
+    }
+  ],
+  "rows": [
+    {
+      "seed": 11,
+      "h2_first_action": "q_pair",
+      "greedy_first_action": "edit_V",
+      "h2_terminal": "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "greedy_terminal": "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "h2_utility": 0.4473684210526316,
+      "greedy_utility": 0.4473684210526316,
+      "incremental_gain": 0.0,
+      "terminal_divergence": false,
+      "trajectory_divergence": true,
+      "h2_n_steps": 12,
+      "h2_n_probe": 4,
+      "h2_n_edit": 8,
+      "h2_probe_spent": 160,
+      "h2_edit_spent": 160,
+      "h2_probe_budget_fraction": 0.4,
+      "h2_action_sequence": [
+        "q_pair",
+        "edit_V",
+        "edit_V",
+        "edit_R",
+        "edit_R",
+        "edit_V",
+        "q_pair",
+        "q_pair",
+        "edit_V",
+        "edit_V",
+        "edit_V",
+        "q_pair"
+      ],
+      "h2_minimum_selection_margin": 0.0001443503396673096
+    },
+    {
+      "seed": 23,
+      "h2_first_action": "edit_R",
+      "greedy_first_action": "edit_V",
+      "h2_terminal": "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "greedy_terminal": "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "h2_utility": 0.4473684210526316,
+      "greedy_utility": 0.4473684210526316,
+      "incremental_gain": 0.0,
+      "terminal_divergence": false,
+      "trajectory_divergence": true,
+      "h2_n_steps": 13,
+      "h2_n_probe": 3,
+      "h2_n_edit": 10,
+      "h2_probe_spent": 120,
+      "h2_edit_spent": 200,
+      "h2_probe_budget_fraction": 0.3,
+      "h2_action_sequence": [
+        "edit_R",
+        "edit_R",
+        "edit_V",
+        "q_pair",
+        "edit_R",
+        "edit_F",
+        "edit_V",
+        "q_pair",
+        "edit_R",
+        "edit_V",
+        "edit_F",
+        "edit_V",
+        "q_pair"
+      ],
+      "h2_minimum_selection_margin": 3.4073277069890384e-05
+    },
+    {
+      "seed": 37,
+      "h2_first_action": "edit_V",
+      "greedy_first_action": "edit_V",
+      "h2_terminal": "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "greedy_terminal": "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "h2_utility": 0.4473684210526316,
+      "greedy_utility": 0.4473684210526316,
+      "incremental_gain": 0.0,
+      "terminal_divergence": false,
+      "trajectory_divergence": true,
+      "h2_n_steps": 12,
+      "h2_n_probe": 4,
+      "h2_n_edit": 8,
+      "h2_probe_spent": 160,
+      "h2_edit_spent": 160,
+      "h2_probe_budget_fraction": 0.4,
+      "h2_action_sequence": [
+        "edit_V",
+        "edit_R",
+        "edit_V",
+        "q_pair",
+        "edit_F",
+        "q_pair",
+        "edit_F",
+        "q_pair",
+        "edit_R",
+        "q_pair",
+        "edit_V",
+        "edit_V"
+      ],
+      "h2_minimum_selection_margin": 0.00014233108529820848
+    },
+    {
+      "seed": 41,
+      "h2_first_action": "edit_R",
+      "greedy_first_action": "edit_V",
+      "h2_terminal": "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07",
+      "greedy_terminal": "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "h2_utility": 0.5789473684210527,
+      "greedy_utility": 0.4473684210526316,
+      "incremental_gain": 0.13157894736842107,
+      "terminal_divergence": true,
+      "trajectory_divergence": true,
+      "h2_n_steps": 14,
+      "h2_n_probe": 2,
+      "h2_n_edit": 12,
+      "h2_probe_spent": 80,
+      "h2_edit_spent": 240,
+      "h2_probe_budget_fraction": 0.2,
+      "h2_action_sequence": [
+        "edit_R",
+        "edit_R",
+        "edit_R",
+        "edit_R",
+        "edit_V",
+        "edit_V",
+        "q_pair",
+        "edit_R",
+        "q_pair",
+        "edit_V",
+        "edit_V",
+        "edit_V",
+        "edit_V",
+        "edit_V"
+      ],
+      "h2_minimum_selection_margin": 6.746947030772388e-05
+    },
+    {
+      "seed": 53,
+      "h2_first_action": "edit_V",
+      "greedy_first_action": "edit_V",
+      "h2_terminal": "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+      "greedy_terminal": "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+      "h2_utility": 0.42105263157894735,
+      "greedy_utility": 0.42105263157894735,
+      "incremental_gain": 0.0,
+      "terminal_divergence": false,
+      "trajectory_divergence": true,
+      "h2_n_steps": 12,
+      "h2_n_probe": 4,
+      "h2_n_edit": 8,
+      "h2_probe_spent": 160,
+      "h2_edit_spent": 160,
+      "h2_probe_budget_fraction": 0.4,
+      "h2_action_sequence": [
+        "edit_V",
+        "edit_R",
+        "edit_V",
+        "edit_F",
+        "q_pair",
+        "q_pair",
+        "q_pair",
+        "q_pair",
+        "edit_V",
+        "edit_R",
+        "edit_V",
+        "edit_R"
+      ],
+      "h2_minimum_selection_margin": 0.0003007049903260284
+    }
+  ],
+  "phase_d_authorized": false
+}

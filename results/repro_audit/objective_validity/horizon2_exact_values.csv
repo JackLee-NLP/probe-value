@@ -1,0 +1,9 @@
+fixture_version,objective_version,planner,action,remaining_budget,action_cost,analytical_expected_value,implemented_expected_value,absolute_error,selected_action,selection_margin,is_selected,tie_break_key
+1,canonical-myopic-v1,myopic,edit_A,2,1,0.5000000000,0.5000000000,0.0000000000,edit_safe,0.1250000000,false,edit_A
+1,canonical-myopic-v1,myopic,edit_B,2,1,0.5000000000,0.5000000000,0.0000000000,edit_safe,0.1250000000,false,edit_B
+1,canonical-myopic-v1,myopic,edit_safe,2,1,0.8250000000,0.8250000000,0.0000000000,edit_safe,0.1250000000,true,edit_safe
+1,canonical-myopic-v1,myopic,q_pair,2,1,0.7000000000,0.7000000000,0.0000000000,edit_safe,0.1250000000,false,q_pair
+1,canonical-h2-v1,horizon2,edit_A,2,1,0.5000000000,0.5000000000,0.0000000000,q_pair,0.0750000000,false,edit_A
+1,canonical-h2-v1,horizon2,edit_B,2,1,0.5000000000,0.5000000000,0.0000000000,q_pair,0.0750000000,false,edit_B
+1,canonical-h2-v1,horizon2,edit_safe,2,1,0.8250000000,0.8250000000,0.0000000000,q_pair,0.0750000000,false,edit_safe
+1,canonical-h2-v1,horizon2,q_pair,2,1,0.9000000000,0.9000000000,0.0000000000,q_pair,0.0750000000,true,q_pair

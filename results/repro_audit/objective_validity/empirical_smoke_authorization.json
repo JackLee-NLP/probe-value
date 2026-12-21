@@ -1,0 +1,8 @@
+{
+  "objective_tests_pass": true,
+  "behavioral_tests_pass": "6/6",
+  "regression_pass": true,
+  "b1_replay_pass": true,
+  "authorized": true,
+  "phase_d_authorized": false
+}

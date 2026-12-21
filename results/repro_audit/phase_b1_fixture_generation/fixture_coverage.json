@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "status": "complete",
+  "reason": "",
+  "n_observations": 460,
+  "n_selection_observations": 60,
+  "n_canonical_requests": 460,
+  "exact_observation_order_recorded": true,
+  "final_prompt": "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+  "expected_final_prompt": "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+  "terminal_matches_fixture": true
+}

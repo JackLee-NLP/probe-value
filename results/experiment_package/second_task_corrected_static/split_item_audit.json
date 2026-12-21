@@ -1,0 +1,1018 @@
+{
+  "status": "PASS",
+  "headroom_n": 229,
+  "d_test_n": 38,
+  "intersection_count": 0,
+  "headroom_ids_sha256": "298ee3b6d778d3ab4a90fbc1e80b78cbc00620645d0286293a4edc9bf9f2d3dc",
+  "dtest_ids_sha256": "f689d848acad2963096e1086c7822f133ac0afae1dce59c9045f13ba75f6ed10",
+  "split_builder_seed": 11,
+  "paired_item_changes": {
+    "horizon2": [
+      {
+        "seed": 11,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 11,
+        "example_id": "220",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 11,
+        "example_id": "26",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "288",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "291",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 23,
+        "example_id": "220",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 23,
+        "example_id": "26",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "288",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "291",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 37,
+        "example_id": "220",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 37,
+        "example_id": "26",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "288",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "291",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 53,
+        "example_id": "221",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "277",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 53,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "179",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      }
+    ],
+    "myopic": [
+      {
+        "seed": 11,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 11,
+        "example_id": "220",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 11,
+        "example_id": "26",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "288",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "291",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 23,
+        "example_id": "220",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 23,
+        "example_id": "26",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "288",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "291",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 41,
+        "example_id": "220",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 41,
+        "example_id": "26",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "288",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "291",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 53,
+        "example_id": "221",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "277",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 53,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "179",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      }
+    ],
+    "uncertainty": [
+      {
+        "seed": 11,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 11,
+        "example_id": "220",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 11,
+        "example_id": "26",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "288",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "291",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 11,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 23,
+        "example_id": "220",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 23,
+        "example_id": "26",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "288",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "291",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 23,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 37,
+        "example_id": "220",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 37,
+        "example_id": "26",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "288",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "291",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 37,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 41,
+        "example_id": "220",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 41,
+        "example_id": "26",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "288",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "291",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 41,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "219",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 53,
+        "example_id": "221",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "277",
+        "greedy_correct": 1,
+        "planner_correct": 0
+      },
+      {
+        "seed": 53,
+        "example_id": "48",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "49",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "51",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "179",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "180",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "289",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "290",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "172",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      },
+      {
+        "seed": 53,
+        "example_id": "175",
+        "greedy_correct": 0,
+        "planner_correct": 1
+      }
+    ]
+  },
+  "paired_item_change_counts": {
+    "horizon2": 51,
+    "myopic": 51,
+    "uncertainty": 64
+  }
+}

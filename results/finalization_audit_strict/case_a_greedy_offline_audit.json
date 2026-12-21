@@ -1,0 +1,620 @@
+{
+  "status": "PASS",
+  "case": "A",
+  "task": "gsm8k",
+  "model": "openai/gpt-4o-mini",
+  "seed": 11,
+  "planner": "greedy",
+  "source_checkpoint": "results/finalization_audit_strict/A_gsm8k_s11/checkpoints/threshold_gsm8k_greedy_s11_d20.json",
+  "source_checkpoint_sha256": "cfb283e91c2545a83293bf4f03d73bef3de36c50a42f7a62291174eb2fbcd7ed",
+  "offline_only": true,
+  "api_calls": 0,
+  "checks": {
+    "saved_posterior_is_uninformative": true,
+    "reconstructed_belief_retained": true,
+    "primary_fit": true,
+    "shortlist_reconstructed_exactly": true,
+    "empirical_statistics_reconstructed_exactly": true,
+    "v0_scores_reconstructed_from_empirical_means": true,
+    "v0_ranking_reconstructed_exactly": true,
+    "saved_posterior_differs_from_reconstruction": true
+  },
+  "observation_count": 380,
+  "saved_finalization": {
+    "candidate_prompt_hashes": [
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07",
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c"
+    ],
+    "belief_retained": false,
+    "posterior_means": {
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7": 0.5,
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07": 0.5,
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213": 0.5,
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c": 0.5
+    },
+    "posterior_variances": {
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7": null,
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07": null,
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213": null,
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c": null
+    },
+    "posterior_mean_ranking": [
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07",
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c"
+    ],
+    "v0_scores": {
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7": 0.48333333333333334,
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07": 0.2,
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213": 0.5,
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c": 0.26666666666666666
+    },
+    "candidate_ranking": [
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c",
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07"
+    ],
+    "ranking_rule": "descending V0 score, then ascending full prompt hash; V0 uses eligible empirical means according to the frozen protocol",
+    "empirical_search_statistics": {
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7": {
+        "n": 300,
+        "mean": 0.48333333333333334
+      },
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07": {
+        "n": 20,
+        "mean": 0.2
+      },
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213": {
+        "n": 30,
+        "mean": 0.5
+      },
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c": {
+        "n": 30,
+        "mean": 0.26666666666666666
+      }
+    },
+    "shortlist": [
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c"
+    ],
+    "shortlist_rule": "top-k eligible empirical search means, then ascending full prompt hash",
+    "selection_scores": {
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213": 0.55,
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7": 0.6,
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c": 0.35
+    },
+    "selection_score_definition": "mean correctness on the frozen D_select slice",
+    "selection_observations": {
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213": [
+        {
+          "example_id": "gsm8k_00609",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how many pounds of butter Juan will need to make 4 dozen croissants each day for a week, we can follow these steps:\n\n1. Calculate the amount of butter needed for 4 dozen croissants:\n   - It takes 1/4 pound of butter to make 1 dozen croissants.\n   - Therefore, for 4 dozen croissants, the butter needed is:\n     \\[\n     4 \\text{ dozen} \\times \\frac{1}{4} \\text{ pound/dozen} = 1 \\text{ pound}\n     \\]\n\n2. Calculate the total amount of butter needed for a week (7 days):\n   - If he makes 1 "
+        },
+        {
+          "example_id": "gsm8k_00871",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how many pizza pieces Tobias has eaten, we will calculate the number of pieces he ate each day and sum them up.\n\n1. **First Day:**\n   Tobias ate \\( \\frac{2}{5} \\) of the 60 pieces.\n   \\[\n   \\text{Pieces eaten on the first day} = \\frac{2}{5} \\times 60 = 24 \\text{ pieces}\n   \\]\n\n2. **Second Day:**\n   Tobias ate 10 pieces.\n   \\[\n   \\text{Pieces eaten on the second day} = 10 \\text{ pieces}\n   \\]\n\n3. **Remaining Pieces after the First and Second Days:**\n   After the first day, the remaini"
+        },
+        {
+          "example_id": "gsm8k_00543",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how much more Jairus will get than Jenny, we first calculate the total earnings for each of them after completing 20 tasks.\n\nFor Jairus:\n- Earnings per task = $0.8\n- Total tasks = 20\n- Total earnings for Jairus = 20 tasks * $0.8/task = $16.00\n\nFor Jenny:\n- Earnings per task = $0.5\n- Total tasks = 20\n- Total earnings for Jenny = 20 tasks * $0.5/task = $10.00\n\nNow, we find the difference in their earnings:\n- Difference = Total earnings of Jairus - Total earnings of Jenny\n- Difference ="
+        },
+        {
+          "example_id": "gsm8k_01074",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Teddy finished half of a 500 piece puzzle, which means he placed 250 pieces from that puzzle. Then, he started and finished another 500 piece puzzle, adding another 500 pieces. \n\nTo find the total number of pieces Teddy placed during that hour, we add the pieces from both puzzles:\n\n250 pieces (from the first puzzle) + 500 pieces (from the second puzzle) = 750 pieces.\n\nAnswer: 750"
+        },
+        {
+          "example_id": "gsm8k_01273",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how many marbles Mazie gave to Darla, we first need to determine how many marbles Dallas originally had before dropping 4.\n\nDallas has 21 marbles after dropping 4, so we can calculate how many he had before dropping them:\n\n21 marbles + 4 marbles = 25 marbles.\n\nNow, since Mazie originally had 52 marbles and she gave some to Dallas and some to Darla, we can find out how many marbles Darla received by subtracting the number of marbles Dallas has from the total number of marbles:\n\n52 mar"
+        },
+        {
+          "example_id": "gsm8k_00857",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Initially, the amount of water passing through the river is 4000 gallons. After a day of heavy rain, this amount doubles:\n\n4000 gallons * 2 = 8000 gallons.\n\nOn the third day, the volume of water increases by an additional 6000 gallons:\n\n8000 gallons + 6000 gallons = 14000 gallons.\n\nTherefore, the total amount of water passing through the river at that point after three days is 14000 gallons.\n\nAnswer: 14000 gallons."
+        },
+        {
+          "example_id": "gsm8k_00792",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how much money Damien makes in a 30-day month, we first calculate the total number of bottle caps he finds in that month.\n\nDamien finds 10 bottle caps per day. Therefore, in 30 days, he finds:\n\n10 bottle caps/day * 30 days = 300 bottle caps.\n\nNext, we calculate the total value of these bottle caps. Each bottle cap is worth $0.25, so the total value is:\n\n300 bottle caps * $0.25/bottle cap = $75.00.\n\nThus, Damien makes $75.00 in a 30-day month.\n\nAnswer: $75.00"
+        },
+        {
+          "example_id": "gsm8k_00410",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "First, let's calculate the total cost of the taffy. The sale is \"Buy 1 pound at $3, get 1 pound 1/2 off.\" \n\n1. The cost of the first pound of taffy is $3.\n2. The second pound is half off, so it costs $3 / 2 = $1.50.\n\nTotal cost for taffy:\n\\[ \n3 + 1.50 = 4.50 \n\\]\n\nNext, we calculate the cost of the mixed bag of seashells:\n\\[ \n1.50 \n\\]\n\nNow, we calculate the cost of the magnets. There are 4 magnets at $0.25 each:\n\\[ \n4 \\times 0.25 = 1.00 \n\\]\n\nNow, we sum up all the costs:\n\\[\n\\text{Total cost} = \\t"
+        },
+        {
+          "example_id": "gsm8k_00256",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To calculate the total amount of money Brady has in his piggy bank, we need to find the value of each type of coin and bill he has and then sum them up.\n\n1. **Pennies**: \n   - Brady has 100 pennies.\n   - Value of pennies = 100 pennies × $0.01 = $1.00\n\n2. **Nickels**: \n   - Brady has 40 nickels.\n   - Value of nickels = 40 nickels × $0.05 = $2.00\n\n3. **Dimes**: \n   - Brady has 20 dimes.\n   - Value of dimes = 20 dimes × $0.10 = $2.00\n\n4. **Dollar Bills**: \n   - Brady has 40 dollar bills.\n   - Value"
+        },
+        {
+          "example_id": "gsm8k_00421",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Initially, there were 50 cats on the rock. \n\nFour boats carried away 5 cats each:\n- Total cats taken away = 4 boats * 5 cats/boat = 20 cats.\n\nNow, we subtract the cats taken away from the initial number:\n- Remaining cats = 50 cats - 20 cats = 30 cats.\n\nNext, 3/5 of the remaining cats ran after a mouse:\n- Number of cats that ran = (3/5) * 30 cats = 18 cats.\n\nFinally, we subtract the cats that ran after the mouse from the remaining cats:\n- Cats left on the rock = 30 cats - 18 cats = 12 cats.\n\nThus"
+        },
+        {
+          "example_id": "gsm8k_00149",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Let the number of Facebook friends Dorothy has be represented as \\( D \\).\n\nAccording to the problem:\n- Charlie has three times as many friends as Dorothy, so we can express this as:\n  \\[\n  C = 3D\n  \\]\n- James has four times as many friends as Dorothy, which can be expressed as:\n  \\[\n  J = 4D\n  \\]\n\nWe know from the problem that Charlie has 12 friends:\n\\[\nC = 12\n\\]\n\nSubstituting the expression for Charlie's friends into the equation:\n\\[\n3D = 12\n\\]\n\nTo find \\( D \\), we divide both sides by 3:\n\\[\nD "
+        },
+        {
+          "example_id": "gsm8k_00048",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how many pieces of wire Tracy obtained, we first need to convert the length of the wire from feet to inches. \n\n1 foot is equal to 12 inches, so:\n4 feet = 4 × 12 inches = 48 inches.\n\nNow, we divide the total length of the wire by the length of each piece:\n48 inches ÷ 6 inches per piece = 8 pieces.\n\nTherefore, Tracy obtained 8 pieces of wire.\n\nAnswer: 8"
+        },
+        {
+          "example_id": "gsm8k_01161",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Abraham owns 80 square meters of land. \n\n1. He sold half of the land:\n   \\[\n   \\text{Half of 80 square meters} = \\frac{80}{2} = 40 \\text{ square meters}\n   \\]\n   He sold this for $50.\n\n2. He then sold another 1/4 of his land:\n   \\[\n   \\text{1/4 of 80 square meters} = \\frac{80}{4} = 20 \\text{ square meters}\n   \\]\n   He sold this for $30.\n\n3. After these two sales, we calculate how much land he has left:\n   \\[\n   \\text{Total land sold} = 40 + 20 = 60 \\text{ square meters}\n   \\]\n   \\[\n   \\text{Rema"
+        },
+        {
+          "example_id": "gsm8k_01160",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how many tax reports the IRS received on Wednesday, we can use the information provided.\n\n1. Total reports received in the week: 5168\n2. Reports received on Monday and Tuesday: 1907\n3. Reports received on Thursday and Friday: 2136\n\nFirst, we can calculate the total reports received on Monday, Tuesday, Thursday, and Friday:\n\nTotal reports from Monday, Tuesday, Thursday, and Friday = Reports on Monday and Tuesday + Reports on Thursday and Friday\n= 1907 + 2136\n= 4043\n\nNow, we can find t"
+        },
+        {
+          "example_id": "gsm8k_00102",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "John drinks a glass of water with breakfast, lunch, and dinner every weekday, plus one before bed. This totals to:\n\n- 3 glasses (breakfast, lunch, dinner) + 1 glass (before bed) = 4 glasses of water per day.\n\nSince he does this every weekday (Monday to Friday), he drinks:\n\n- 4 glasses/day * 5 days = 20 glasses of water during the weekdays.\n\nOn the weekends (Saturday and Sunday), he does not drink any water with dinner, so he only drinks water during breakfast and lunch:\n\n- 2 glasses (breakfast a"
+        },
+        {
+          "example_id": "gsm8k_00630",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how many men can stay upright on the wave, we can follow these steps:\n\n1. Calculate the number of riders who can stay upright:\n   - 25% of 100 riders = 0.25 * 100 = 25 riders.\n\n2. Determine how many of these riders are women:\n   - 60% of the 25 riders = 0.60 * 25 = 15 women.\n\n3. Calculate the number of men who can stay upright:\n   - Total riders who can stay upright - Number of women = 25 - 15 = 10 men.\n\nTherefore, the number of men who can stay upright on the wave is 10.\n\nAnswer: 10"
+        },
+        {
+          "example_id": "gsm8k_00634",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Let's break down the information given:\n\n1. Naomi caught 17 fish.\n2. Darren caught 6 less than Naomi, so:\n   \\[\n   \\text{Darren's fish} = 17 - 6 = 11\n   \\]\n3. Tommy caught 3 more fish than Darren, so:\n   \\[\n   \\text{Tommy's fish} = 11 + 3 = 14\n   \\]\n\nTherefore, Tommy caught 14 fish.\n\nAnswer: 14"
+        },
+        {
+          "example_id": "gsm8k_00835",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To solve the problem, we first determine the speed of the kangaroos and then calculate the time it would take for the turtles.\n\n1. **Determine the speed of the kangaroos:**\n   - If 3 kangaroos take 18 hours to cross the highway, we can denote the distance across the highway as \\( D \\).\n   - The speed of the kangaroos can be calculated as:\n     \\[\n     \\text{Speed of 3 kangaroos} = \\frac{D}{18 \\text{ hours}}\n     \\]\n   - Since they are traveling at the same speed, we can denote the speed of one k"
+        },
+        {
+          "example_id": "gsm8k_01316",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "First, we calculate the cost of the radiator after the discount. The original cost is $400, and with an 80% discount, he pays:\n\n\\[\n400 \\times (1 - 0.80) = 400 \\times 0.20 = 80\n\\]\n\nSo, the cost of the radiator is $80.\n\nNext, we calculate the cost of hiring the mechanic. The mechanic charges $50 per hour for 3 hours:\n\n\\[\n50 \\times 3 = 150\n\\]\n\nNow, we add the cost of the radiator and the cost of the mechanic:\n\n\\[\n80 + 150 = 230\n\\]\n\nTherefore, the total amount Mark paid is $230.\n\nAnswer: 230"
+        },
+        {
+          "example_id": "gsm8k_00632",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Let's denote the number of snowflake stamps as \\( S \\), the number of truck stamps as \\( T \\), and the number of rose stamps as \\( R \\).\n\nFrom the problem, we know:\n- \\( S = 16 \\) (Max bought 16 snowflake stamps)\n- \\( T = S + 3 \\) (He bought 3 more truck stamps than snowflake stamps)\n- \\( R = T - 9 \\) (He bought 9 fewer rose stamps than truck stamps)\n\nNow, we can substitute the value of \\( S \\) into the equation for \\( T \\):\n\\[\nT = 16 + 3 = 19\n\\]\n\nNext, we substitute the value of \\( T \\) into th"
+        }
+      ],
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7": [
+        {
+          "example_id": "gsm8k_00609",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how much butter Juan will need to make 4 dozen croissants for a week, we can follow these steps:\n\n1. **Calculate the amount of butter needed for 4 dozen croissants:**\n   Since it takes 1/4 pound of butter to make 1 dozen croissants, for 4 dozen, the calculation is:\n   \\[\n   \\text{Butter for 4 dozen} = 4 \\times \\frac{1}{4} \\text{ pound} = 1 \\text{ pound}\n   \\]\n\n2. **Calculate the total amount of butter needed for a week:**\n   Juan wants to make 4 dozen croissants each day for a week ("
+        },
+        {
+          "example_id": "gsm8k_00871",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how many pieces of pizza Tobias has eaten, we will break down the problem step by step.\n\n1. **Total pieces of pizza**: 60 pieces.\n\n2. **Pieces eaten on the first day**:\n   Tobias ate \\( \\frac{2}{5} \\) of the pizza on the first day.\n   \\[\n   \\text{Pieces eaten on the first day} = \\frac{2}{5} \\times 60 = 24 \\text{ pieces}\n   \\]\n\n3. **Remaining pieces after the first day**:\n   \\[\n   \\text{Remaining pieces} = 60 - 24 = 36 \\text{ pieces}\n   \\]\n\n4. **Pieces eaten on the second day**:\n   To"
+        },
+        {
+          "example_id": "gsm8k_00543",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how much more Jairus will earn than Jenny, we first calculate the total earnings for each of them after completing 20 tasks.\n\nFor Jairus:\n- Earnings per task = $0.8\n- Total tasks = 20\n- Total earnings for Jairus = 20 tasks * $0.8/task = $16\n\nFor Jenny:\n- Earnings per task = $0.5\n- Total tasks = 20\n- Total earnings for Jenny = 20 tasks * $0.5/task = $10\n\nNow, we find the difference in their earnings:\n- Difference = Jairus's earnings - Jenny's earnings\n- Difference = $16 - $10 = $6\n\nTh"
+        },
+        {
+          "example_id": "gsm8k_01074",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Teddy finished half of a 500 piece puzzle, which means he placed:\n\n\\[\n\\frac{500}{2} = 250 \\text{ pieces}\n\\]\n\nThen, he started and finished another 500 piece puzzle, which means he placed:\n\n\\[\n500 \\text{ pieces}\n\\]\n\nNow, to find the total number of puzzle pieces Teddy placed during that hour, we add the pieces from both puzzles:\n\n\\[\n250 + 500 = 750 \\text{ pieces}\n\\]\n\nTherefore, Teddy placed a total of **750 puzzle pieces** during that hour."
+        },
+        {
+          "example_id": "gsm8k_01273",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how many marbles Mazie gave to Darla, we first need to determine how many marbles Dallas originally received from Mazie.\n\nDallas has a total of 21 marbles after dropping 4 of them. This means that before dropping the 4 marbles, he had:\n\n\\[\n21 + 4 = 25 \\text{ marbles}\n\\]\n\nNow, since Mazie originally had 52 marbles and she gave some to Dallas and some to Darla, we can find out how many marbles Darla received by subtracting the number of marbles Dallas has from the total number of marbl"
+        },
+        {
+          "example_id": "gsm8k_00857",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find the total amount of water passing through the river at that point after three days, we can follow these steps:\n\n1. **Initial amount of water**: On the first day, the amount of water passing through the river is 4000 gallons.\n\n2. **After heavy rain on the second day**: The amount of water doubles. Therefore, the amount of water on the second day is:\n   \\[\n   4000 \\text{ gallons} \\times 2 = 8000 \\text{ gallons}\n   \\]\n\n3. **Increase on the third day**: On the third day, the volume of water "
+        },
+        {
+          "example_id": "gsm8k_00792",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how much money Damien makes in a 30-day month from collecting bottle caps, we can follow these steps:\n\n1. Determine how many bottle caps he collects in a month:\n   \\[\n   \\text{Bottle caps per day} = 10\n   \\]\n   \\[\n   \\text{Total bottle caps in 30 days} = 10 \\text{ caps/day} \\times 30 \\text{ days} = 300 \\text{ caps}\n   \\]\n\n2. Calculate the total value of the bottle caps:\n   \\[\n   \\text{Value per bottle cap} = 0.25 \\text{ dollars}\n   \\]\n   \\[\n   \\text{Total value} = 300 \\text{ caps} \\t"
+        },
+        {
+          "example_id": "gsm8k_00410",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Let's calculate how much Sally spent at the trinket shop.\n\n1. **Taffy**: The sale is \"Buy 1 pound at $3, get 1 pound 1/2 off.\" \n   - The first pound costs $3.\n   - The second pound is half off, so it costs $3 / 2 = $1.50.\n   - Total cost for taffy = $3 + $1.50 = $4.50.\n\n2. **Mixed bag of seashells**: This costs $1.50.\n\n3. **Magnets**: Each magnet costs $0.25, and she bought 4 magnets.\n   - Total cost for magnets = 4 * $0.25 = $1.00.\n\nNow, let's add up all her expenses:\n- Total spent on taffy: $4"
+        },
+        {
+          "example_id": "gsm8k_00256",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To calculate the total amount of money Brady has in his piggy bank, we need to find the value of each type of coin and bill he has and then sum them up.\n\n1. **Pennies**: \n   - Brady has 100 pennies.\n   - The value of pennies is \\(100 \\times 0.01 = 1.00\\) dollars.\n\n2. **Nickels**: \n   - Brady has 40 nickels.\n   - The value of nickels is \\(40 \\times 0.05 = 2.00\\) dollars.\n\n3. **Dimes**: \n   - Brady has 20 dimes.\n   - The value of dimes is \\(20 \\times 0.10 = 2.00\\) dollars.\n\n4. **Dollar Bills**: \n "
+        },
+        {
+          "example_id": "gsm8k_00421",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Let's break down the problem step by step.\n\n1. **Initial number of cats**: There are 50 cats on the rock.\n\n2. **Cats taken by the boats**: Four boats carried away 5 cats each. \n   \\[\n   \\text{Total cats taken} = 4 \\text{ boats} \\times 5 \\text{ cats/boat} = 20 \\text{ cats}\n   \\]\n\n3. **Remaining cats after the boats**: \n   \\[\n   \\text{Remaining cats} = 50 \\text{ cats} - 20 \\text{ cats} = 30 \\text{ cats}\n   \\]\n\n4. **Cats that ran after the mouse**: 3/5 of the remaining cats ran after a mouse.\n   \\["
+        },
+        {
+          "example_id": "gsm8k_00149",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Let's denote the number of Facebook friends Dorothy has as \\( D \\).\n\nAccording to the problem, Charlie has three times as many friends as Dorothy. Since Charlie has 12 friends, we can set up the equation:\n\n\\[\n3D = 12\n\\]\n\nTo find \\( D \\), we divide both sides by 3:\n\n\\[\nD = \\frac{12}{3} = 4\n\\]\n\nSo, Dorothy has 4 Facebook friends.\n\nNext, we know that James has four times as many friends as Dorothy. Therefore, we can calculate the number of friends James has:\n\n\\[\nJ = 4D = 4 \\times 4 = 16\n\\]\n\nThus, J"
+        },
+        {
+          "example_id": "gsm8k_00048",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how many pieces of wire Tracy obtained, we first need to convert the length of the wire from feet to inches, since the pieces are measured in inches.\n\n1 foot is equal to 12 inches. Therefore, 4 feet is:\n\n\\[\n4 \\text{ feet} \\times 12 \\text{ inches/foot} = 48 \\text{ inches}\n\\]\n\nNow, we know that Tracy cut the wire into pieces that are each 6 inches long. To find out how many 6-inch pieces can be obtained from 48 inches, we divide the total length of the wire by the length of each piece:"
+        },
+        {
+          "example_id": "gsm8k_01161",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Let's break down the sales of Abraham's land step by step.\n\n1. **Total land owned**: 80 square meters.\n\n2. **First sale**: He sold half of his land.\n   - Half of 80 square meters = \\( \\frac{80}{2} = 40 \\) square meters.\n   - He sold this for $50.\n\n3. **Remaining land after the first sale**:\n   - Remaining land = \\( 80 - 40 = 40 \\) square meters.\n\n4. **Second sale**: He sold another 1/4 of his land.\n   - 1/4 of 40 square meters = \\( \\frac{40}{4} = 10 \\) square meters.\n   - He sold this for $30.\n\n"
+        },
+        {
+          "example_id": "gsm8k_01160",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how many tax reports the IRS received on Wednesday, we can start by determining the total number of reports received on Monday, Tuesday, Thursday, and Friday, and then subtract that from the total reports received for the week.\n\n1. Total reports received in the week: 5168\n2. Reports received on Monday and Tuesday: 1907\n3. Reports received on Thursday and Friday: 2136\n\nNow, we can add the reports received on Monday and Tuesday to those received on Thursday and Friday:\n\n\\[\n1907 + 2136 "
+        },
+        {
+          "example_id": "gsm8k_00102",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "John drinks a glass of water with breakfast, lunch, and dinner every weekday, plus one before bed. This totals to:\n\n- 3 glasses (breakfast, lunch, dinner) + 1 glass (before bed) = 4 glasses of water per day.\n\nSince he does this every weekday (Monday to Friday), we calculate the total for the weekdays:\n\n- 4 glasses/day × 5 days = 20 glasses of water during the weekdays.\n\nOn the weekends (Saturday and Sunday), John does not drink any water with dinner, but he still has water with breakfast and lun"
+        },
+        {
+          "example_id": "gsm8k_00630",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To find out how many men can stay upright on the wave, we can follow these steps:\n\n1. **Calculate the number of riders who can stay upright**: \n   Since only 25% of the riders can stay upright, we calculate:\n   \\[\n   \\text{Number of riders who stay upright} = 100 \\times 0.25 = 25\n   \\]\n\n2. **Calculate the number of women who can stay upright**: \n   Of those who stay upright, 60% are women. Therefore, we calculate:\n   \\[\n   \\text{Number of women who stay upright} = 25 \\times 0.60 = 15\n   \\]\n\n3. *"
+        },
+        {
+          "example_id": "gsm8k_00634",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Let's break down the information given:\n\n1. Naomi caught 17 fish.\n2. Darren caught 6 less than Naomi. Therefore, we can calculate the number of fish Darren caught:\n   \\[\n   \\text{Darren's fish} = \\text{Naomi's fish} - 6 = 17 - 6 = 11\n   \\]\n\n3. Tommy caught 3 more fish than Darren. So, we can calculate the number of fish Tommy caught:\n   \\[\n   \\text{Tommy's fish} = \\text{Darren's fish} + 3 = 11 + 3 = 14\n   \\]\n\nThus, Tommy caught **14 fish**."
+        },
+        {
+          "example_id": "gsm8k_00835",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "To solve the problem, we first need to determine the speed of the kangaroos and then use that information to find out how long it will take the turtles.\n\n1. **Determine the speed of the kangaroos:**\n   - If 3 kangaroos take 18 hours to cross the highway, we can assume that the distance they travel is the same regardless of the number of kangaroos.\n   - Let \\( D \\) be the distance across the highway.\n   - The time taken by the kangaroos is 18 hours, so the speed of the kangaroos can be calculated"
+        },
+        {
+          "example_id": "gsm8k_01316",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "First, let's calculate the cost of the radiator after the discount. The original cost of the radiator is $400, and Mark gets it for 80% off.\n\nTo find the discount amount:\n\\[ \n\\text{Discount} = 400 \\times 0.80 = 320 \n\\]\n\nNow, subtract the discount from the original price to find the price Mark pays for the radiator:\n\\[ \n\\text{Price after discount} = 400 - 320 = 80 \n\\]\n\nNext, we calculate the cost of hiring the mechanic. The mechanic charges $50 per hour and it takes 3 hours to install the radiato"
+        },
+        {
+          "example_id": "gsm8k_00632",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "Let's denote the number of snowflake stamps as \\( S \\), the number of truck stamps as \\( T \\), and the number of rose stamps as \\( R \\).\n\nFrom the problem, we know:\n- \\( S = 16 \\) (Max bought 16 snowflake stamps)\n- \\( T = S + 3 \\) (Max bought 3 more truck stamps than snowflake stamps)\n- \\( R = T - 9 \\) (Max bought 9 fewer rose stamps than truck stamps)\n\nNow, we can substitute the value of \\( S \\) into the equation for \\( T \\):\n\n\\[\nT = 16 + 3 = 19\n\\]\n\nNext, we substitute the value of \\( T \\) into"
+        }
+      ],
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c": [
+        {
+          "example_id": "gsm8k_00609",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"1\"}"
+        },
+        {
+          "example_id": "gsm8k_00871",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\n  \"answer\": \"43\"\n}"
+        },
+        {
+          "example_id": "gsm8k_00543",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"6.0\"}"
+        },
+        {
+          "example_id": "gsm8k_01074",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"750\"}"
+        },
+        {
+          "example_id": "gsm8k_01273",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"31\"}"
+        },
+        {
+          "example_id": "gsm8k_00857",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\n  \"answer\": \"10000 gallons\"\n}"
+        },
+        {
+          "example_id": "gsm8k_00792",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"$75.00\"}"
+        },
+        {
+          "example_id": "gsm8k_00410",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\n  \"answer\": \"$3.00\"\n}"
+        },
+        {
+          "example_id": "gsm8k_00256",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"50.00\"}"
+        },
+        {
+          "example_id": "gsm8k_00421",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"15\"}"
+        },
+        {
+          "example_id": "gsm8k_00149",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"48\"}"
+        },
+        {
+          "example_id": "gsm8k_00048",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"8\"}"
+        },
+        {
+          "example_id": "gsm8k_01161",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\n  \"answer\": \"The total money earned by Abraham after selling all his unused land is $80.\"\n}"
+        },
+        {
+          "example_id": "gsm8k_01160",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\":\"1125\"}"
+        },
+        {
+          "example_id": "gsm8k_00102",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"15\"}"
+        },
+        {
+          "example_id": "gsm8k_00630",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\n  \"answer\": \"30\"\n}"
+        },
+        {
+          "example_id": "gsm8k_00634",
+          "correctness": 1,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\":\"14\"}"
+        },
+        {
+          "example_id": "gsm8k_00835",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"36\"}"
+        },
+        {
+          "example_id": "gsm8k_01316",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\"answer\": \"100\"}"
+        },
+        {
+          "example_id": "gsm8k_00632",
+          "correctness": 0,
+          "format_compliance": 1,
+          "parse_status": "ok",
+          "raw": "{\n  \"answer\": \"34\"\n}"
+        }
+      ]
+    },
+    "selection_item_ids": [
+      "gsm8k_00609",
+      "gsm8k_00871",
+      "gsm8k_00543",
+      "gsm8k_01074",
+      "gsm8k_01273",
+      "gsm8k_00857",
+      "gsm8k_00792",
+      "gsm8k_00410",
+      "gsm8k_00256",
+      "gsm8k_00421",
+      "gsm8k_00149",
+      "gsm8k_00048",
+      "gsm8k_01161",
+      "gsm8k_01160",
+      "gsm8k_00102",
+      "gsm8k_00630",
+      "gsm8k_00634",
+      "gsm8k_00835",
+      "gsm8k_01316",
+      "gsm8k_00632"
+    ],
+    "selection_spent": 60,
+    "terminal_prompt_hash": "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+    "terminal_selection_rule": "descending D_select score, then ascending full prompt hash"
+  },
+  "reconstructed_finalization": {
+    "candidate_prompt_hashes": [
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07",
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c"
+    ],
+    "belief_retained": true,
+    "posterior_means": {
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7": 0.484398409462796,
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07": 0.2192639008731055,
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213": 0.48541376410401066,
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c": 0.26837642854021115
+    },
+    "posterior_variances": {
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7": 0.013265745245004235,
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07": 0.25607994534477785,
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213": 0.1235115630342703,
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c": 0.16007337564070587
+    },
+    "posterior_mean_ranking": [
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c",
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07"
+    ],
+    "v0_scores": {
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7": 0.48333333333333334,
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07": 0.2,
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213": 0.5,
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c": 0.26666666666666666
+    },
+    "candidate_ranking": [
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c",
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07"
+    ],
+    "ranking_rule": "descending V0 score, then ascending full prompt hash; V0 uses eligible empirical means according to the frozen protocol",
+    "empirical_search_statistics": {
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7": {
+        "n": 300,
+        "mean": 0.48333333333333334
+      },
+      "5b8727b223dab2375f7b8a973241385a79623238989a5452c46ea2d1a2f8ed07": {
+        "n": 20,
+        "mean": 0.2
+      },
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213": {
+        "n": 30,
+        "mean": 0.5
+      },
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c": {
+        "n": 30,
+        "mean": 0.26666666666666666
+      }
+    },
+    "shortlist": [
+      "76db089681b766ba3d6e8f0ca03ed899bca02fbf684c2acdb8612fa1e9ef1213",
+      "25ec646293b9edcd15d05ff1cf7d8f31281c3de84cd6f762e8bef7a53f8cf6c7",
+      "c831ddd41e8bd5113902da4904e07db47b79c6827333f4e47ca5cc8abb21c58c"
+    ]
+  },
+  "reconstructed_refit_diagnostics": [
+    {
+      "n_obs": 380,
+      "level": "primary",
+      "fallback_triggers_total": 0,
+      "cov_trace": 9.043289253821836,
+      "cov_det": 0.0005343315082382297
+    }
+  ],
+  "finding": "The saved 0.5 posterior means and null variances are a resume artifact: completed search was skipped and no final refit was performed. The production primary Laplace fit succeeds from the saved observations. The saved shortlist is exactly reproduced by empirical search means.",
+  "modification_policy": "No original or rerun result was modified; this is a separate offline audit."
+}

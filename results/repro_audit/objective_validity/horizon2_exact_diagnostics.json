@@ -1,0 +1,1923 @@
+{
+  "myopic": {
+    "planner_name": "myopic",
+    "objective_version": "canonical-myopic-v1",
+    "action_values": {
+      "edit_A": 0.5,
+      "edit_B": 0.5,
+      "edit_safe": 0.825,
+      "q_pair": 0.7
+    },
+    "q_values": {
+      "edit_A": 0.5,
+      "edit_B": 0.5,
+      "edit_safe": 0.825,
+      "q_pair": 0.7
+    },
+    "selected_action": "edit_safe",
+    "selection_margin": 0.125,
+    "remaining_budget": 2,
+    "first_action_cost": 1,
+    "second_action_values_by_first_observation": {},
+    "tie_break_key": "edit_safe",
+    "tie_break_rule": "lexicographically smallest action ID",
+    "action_diagnostics": {
+      "edit_A": {
+        "first_action": "edit_A",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "failure": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_A",
+                  "failure"
+                ]
+              ]
+            },
+            "terminal_value": 0.5,
+            "selected_terminal_hypothesis": "edit_A"
+          },
+          "success": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_A",
+                  "success"
+                ]
+              ]
+            },
+            "terminal_value": 0.5,
+            "selected_terminal_hypothesis": "edit_A"
+          }
+        }
+      },
+      "edit_B": {
+        "first_action": "edit_B",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "failure": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_B",
+                  "failure"
+                ]
+              ]
+            },
+            "terminal_value": 0.5,
+            "selected_terminal_hypothesis": "edit_B"
+          },
+          "success": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_B",
+                  "success"
+                ]
+              ]
+            },
+            "terminal_value": 0.5,
+            "selected_terminal_hypothesis": "edit_B"
+          }
+        }
+      },
+      "edit_safe": {
+        "first_action": "edit_safe",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "none": {
+            "probability": 1.0,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_safe",
+                  "none"
+                ]
+              ]
+            },
+            "terminal_value": 0.825,
+            "selected_terminal_hypothesis": "safe"
+          }
+        }
+      },
+      "q_pair": {
+        "first_action": "q_pair",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "obs_A": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.7,
+                "B": 0.3
+              },
+              "history": [
+                [
+                  "q_pair",
+                  "obs_A"
+                ]
+              ]
+            },
+            "terminal_value": 0.7,
+            "selected_terminal_hypothesis": "edit_A"
+          },
+          "obs_B": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.3,
+                "B": 0.7
+              },
+              "history": [
+                [
+                  "q_pair",
+                  "obs_B"
+                ]
+              ]
+            },
+            "terminal_value": 0.7,
+            "selected_terminal_hypothesis": "edit_B"
+          }
+        }
+      }
+    },
+    "action_traces": {
+      "edit_A": {
+        "first_action": "edit_A",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "failure": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_A",
+                  "failure"
+                ]
+              ]
+            },
+            "terminal_value": 0.5,
+            "selected_terminal_hypothesis": "edit_A"
+          },
+          "success": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_A",
+                  "success"
+                ]
+              ]
+            },
+            "terminal_value": 0.5,
+            "selected_terminal_hypothesis": "edit_A"
+          }
+        }
+      },
+      "edit_B": {
+        "first_action": "edit_B",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "failure": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_B",
+                  "failure"
+                ]
+              ]
+            },
+            "terminal_value": 0.5,
+            "selected_terminal_hypothesis": "edit_B"
+          },
+          "success": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_B",
+                  "success"
+                ]
+              ]
+            },
+            "terminal_value": 0.5,
+            "selected_terminal_hypothesis": "edit_B"
+          }
+        }
+      },
+      "edit_safe": {
+        "first_action": "edit_safe",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "none": {
+            "probability": 1.0,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_safe",
+                  "none"
+                ]
+              ]
+            },
+            "terminal_value": 0.825,
+            "selected_terminal_hypothesis": "safe"
+          }
+        }
+      },
+      "q_pair": {
+        "first_action": "q_pair",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "obs_A": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.7,
+                "B": 0.3
+              },
+              "history": [
+                [
+                  "q_pair",
+                  "obs_A"
+                ]
+              ]
+            },
+            "terminal_value": 0.7,
+            "selected_terminal_hypothesis": "edit_A"
+          },
+          "obs_B": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.3,
+                "B": 0.7
+              },
+              "history": [
+                [
+                  "q_pair",
+                  "obs_B"
+                ]
+              ]
+            },
+            "terminal_value": 0.7,
+            "selected_terminal_hypothesis": "edit_B"
+          }
+        }
+      }
+    }
+  },
+  "horizon2": {
+    "planner_name": "horizon2",
+    "objective_version": "canonical-h2-v1",
+    "action_values": {
+      "edit_A": 0.5,
+      "edit_B": 0.5,
+      "edit_safe": 0.8249999999999998,
+      "q_pair": 0.9
+    },
+    "q_values": {
+      "edit_A": 0.5,
+      "edit_B": 0.5,
+      "edit_safe": 0.8249999999999998,
+      "q_pair": 0.9
+    },
+    "selected_action": "q_pair",
+    "selection_margin": 0.07500000000000018,
+    "remaining_budget": 2,
+    "first_action_cost": 1,
+    "second_action_values_by_first_observation": {
+      "obs_A": {
+        "probability": 0.5,
+        "posterior": {
+          "state_probabilities": {
+            "A": 0.7,
+            "B": 0.3
+          },
+          "history": [
+            [
+              "q_pair",
+              "obs_A"
+            ]
+          ]
+        },
+        "remaining_budget": 1,
+        "feasible_second_actions": [
+          "edit_A",
+          "edit_B"
+        ],
+        "second_action_values": {
+          "edit_A": 0.9,
+          "edit_B": 0.9
+        },
+        "second_action_diagnostics": {
+          "edit_A": {
+            "value": 0.9,
+            "cost": 1,
+            "observation_branches": {
+              "failure": {
+                "probability": 0.34,
+                "posterior": {
+                  "state_probabilities": {
+                    "A": 0.20588235294117643,
+                    "B": 0.7941176470588235
+                  },
+                  "history": [
+                    [
+                      "q_pair",
+                      "obs_A"
+                    ],
+                    [
+                      "edit_A",
+                      "failure"
+                    ]
+                  ]
+                },
+                "terminal_value": 0.7941176470588235,
+                "selected_terminal_hypothesis": "edit_B"
+              },
+              "success": {
+                "probability": 0.66,
+                "posterior": {
+                  "state_probabilities": {
+                    "A": 0.9545454545454545,
+                    "B": 0.04545454545454545
+                  },
+                  "history": [
+                    [
+                      "q_pair",
+                      "obs_A"
+                    ],
+                    [
+                      "edit_A",
+                      "success"
+                    ]
+                  ]
+                },
+                "terminal_value": 0.9545454545454545,
+                "selected_terminal_hypothesis": "edit_A"
+              }
+            }
+          },
+          "edit_B": {
+            "value": 0.9,
+            "cost": 1,
+            "observation_branches": {
+              "failure": {
+                "probability": 0.66,
+                "posterior": {
+                  "state_probabilities": {
+                    "A": 0.9545454545454545,
+                    "B": 0.04545454545454545
+                  },
+                  "history": [
+                    [
+                      "q_pair",
+                      "obs_A"
+                    ],
+                    [
+                      "edit_B",
+                      "failure"
+                    ]
+                  ]
+                },
+                "terminal_value": 0.9545454545454545,
+                "selected_terminal_hypothesis": "edit_A"
+              },
+              "success": {
+                "probability": 0.34,
+                "posterior": {
+                  "state_probabilities": {
+                    "A": 0.20588235294117643,
+                    "B": 0.7941176470588235
+                  },
+                  "history": [
+                    [
+                      "q_pair",
+                      "obs_A"
+                    ],
+                    [
+                      "edit_B",
+                      "success"
+                    ]
+                  ]
+                },
+                "terminal_value": 0.7941176470588235,
+                "selected_terminal_hypothesis": "edit_B"
+              }
+            }
+          }
+        },
+        "selected_second_action": "edit_A",
+        "terminal_fallback": false,
+        "branch_value": 0.9,
+        "fallback_terminal_hypothesis": null
+      },
+      "obs_B": {
+        "probability": 0.5,
+        "posterior": {
+          "state_probabilities": {
+            "A": 0.3,
+            "B": 0.7
+          },
+          "history": [
+            [
+              "q_pair",
+              "obs_B"
+            ]
+          ]
+        },
+        "remaining_budget": 1,
+        "feasible_second_actions": [
+          "edit_A",
+          "edit_B"
+        ],
+        "second_action_values": {
+          "edit_A": 0.9,
+          "edit_B": 0.9
+        },
+        "second_action_diagnostics": {
+          "edit_A": {
+            "value": 0.9,
+            "cost": 1,
+            "observation_branches": {
+              "failure": {
+                "probability": 0.66,
+                "posterior": {
+                  "state_probabilities": {
+                    "A": 0.04545454545454545,
+                    "B": 0.9545454545454545
+                  },
+                  "history": [
+                    [
+                      "q_pair",
+                      "obs_B"
+                    ],
+                    [
+                      "edit_A",
+                      "failure"
+                    ]
+                  ]
+                },
+                "terminal_value": 0.9545454545454545,
+                "selected_terminal_hypothesis": "edit_B"
+              },
+              "success": {
+                "probability": 0.34,
+                "posterior": {
+                  "state_probabilities": {
+                    "A": 0.7941176470588235,
+                    "B": 0.20588235294117643
+                  },
+                  "history": [
+                    [
+                      "q_pair",
+                      "obs_B"
+                    ],
+                    [
+                      "edit_A",
+                      "success"
+                    ]
+                  ]
+                },
+                "terminal_value": 0.7941176470588235,
+                "selected_terminal_hypothesis": "edit_A"
+              }
+            }
+          },
+          "edit_B": {
+            "value": 0.9,
+            "cost": 1,
+            "observation_branches": {
+              "failure": {
+                "probability": 0.34,
+                "posterior": {
+                  "state_probabilities": {
+                    "A": 0.7941176470588235,
+                    "B": 0.20588235294117643
+                  },
+                  "history": [
+                    [
+                      "q_pair",
+                      "obs_B"
+                    ],
+                    [
+                      "edit_B",
+                      "failure"
+                    ]
+                  ]
+                },
+                "terminal_value": 0.7941176470588235,
+                "selected_terminal_hypothesis": "edit_A"
+              },
+              "success": {
+                "probability": 0.66,
+                "posterior": {
+                  "state_probabilities": {
+                    "A": 0.04545454545454545,
+                    "B": 0.9545454545454545
+                  },
+                  "history": [
+                    [
+                      "q_pair",
+                      "obs_B"
+                    ],
+                    [
+                      "edit_B",
+                      "success"
+                    ]
+                  ]
+                },
+                "terminal_value": 0.9545454545454545,
+                "selected_terminal_hypothesis": "edit_B"
+              }
+            }
+          }
+        },
+        "selected_second_action": "edit_A",
+        "terminal_fallback": false,
+        "branch_value": 0.9,
+        "fallback_terminal_hypothesis": null
+      }
+    },
+    "tie_break_key": "q_pair",
+    "tie_break_rule": "lexicographically smallest action ID",
+    "action_diagnostics": {
+      "edit_A": {
+        "first_action": "edit_A",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "failure": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_A",
+                  "failure"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "q_pair"
+            ],
+            "second_action_values": {
+              "q_pair": 0.5
+            },
+            "second_action_diagnostics": {
+              "q_pair": {
+                "value": 0.5,
+                "cost": 1,
+                "observation_branches": {
+                  "obs_A": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7,
+                        "B": 0.3
+                      },
+                      "history": [
+                        [
+                          "edit_A",
+                          "failure"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7,
+                    "selected_terminal_hypothesis": "edit_A"
+                  },
+                  "obs_B": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.3,
+                        "B": 0.7
+                      },
+                      "history": [
+                        [
+                          "edit_A",
+                          "failure"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.3,
+                    "selected_terminal_hypothesis": "edit_A"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "q_pair",
+            "terminal_fallback": false,
+            "branch_value": 0.5,
+            "fallback_terminal_hypothesis": null
+          },
+          "success": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_A",
+                  "success"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "q_pair"
+            ],
+            "second_action_values": {
+              "q_pair": 0.5
+            },
+            "second_action_diagnostics": {
+              "q_pair": {
+                "value": 0.5,
+                "cost": 1,
+                "observation_branches": {
+                  "obs_A": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7,
+                        "B": 0.3
+                      },
+                      "history": [
+                        [
+                          "edit_A",
+                          "success"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7,
+                    "selected_terminal_hypothesis": "edit_A"
+                  },
+                  "obs_B": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.3,
+                        "B": 0.7
+                      },
+                      "history": [
+                        [
+                          "edit_A",
+                          "success"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.3,
+                    "selected_terminal_hypothesis": "edit_A"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "q_pair",
+            "terminal_fallback": false,
+            "branch_value": 0.5,
+            "fallback_terminal_hypothesis": null
+          }
+        }
+      },
+      "edit_B": {
+        "first_action": "edit_B",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "failure": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_B",
+                  "failure"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "q_pair"
+            ],
+            "second_action_values": {
+              "q_pair": 0.5
+            },
+            "second_action_diagnostics": {
+              "q_pair": {
+                "value": 0.5,
+                "cost": 1,
+                "observation_branches": {
+                  "obs_A": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7,
+                        "B": 0.3
+                      },
+                      "history": [
+                        [
+                          "edit_B",
+                          "failure"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.3,
+                    "selected_terminal_hypothesis": "edit_B"
+                  },
+                  "obs_B": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.3,
+                        "B": 0.7
+                      },
+                      "history": [
+                        [
+                          "edit_B",
+                          "failure"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7,
+                    "selected_terminal_hypothesis": "edit_B"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "q_pair",
+            "terminal_fallback": false,
+            "branch_value": 0.5,
+            "fallback_terminal_hypothesis": null
+          },
+          "success": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_B",
+                  "success"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "q_pair"
+            ],
+            "second_action_values": {
+              "q_pair": 0.5
+            },
+            "second_action_diagnostics": {
+              "q_pair": {
+                "value": 0.5,
+                "cost": 1,
+                "observation_branches": {
+                  "obs_A": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7,
+                        "B": 0.3
+                      },
+                      "history": [
+                        [
+                          "edit_B",
+                          "success"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.3,
+                    "selected_terminal_hypothesis": "edit_B"
+                  },
+                  "obs_B": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.3,
+                        "B": 0.7
+                      },
+                      "history": [
+                        [
+                          "edit_B",
+                          "success"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7,
+                    "selected_terminal_hypothesis": "edit_B"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "q_pair",
+            "terminal_fallback": false,
+            "branch_value": 0.5,
+            "fallback_terminal_hypothesis": null
+          }
+        }
+      },
+      "edit_safe": {
+        "first_action": "edit_safe",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "none": {
+            "probability": 1.0,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_safe",
+                  "none"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "q_pair"
+            ],
+            "second_action_values": {
+              "q_pair": 0.8249999999999998
+            },
+            "second_action_diagnostics": {
+              "q_pair": {
+                "value": 0.8249999999999998,
+                "cost": 1,
+                "observation_branches": {
+                  "obs_A": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7,
+                        "B": 0.3
+                      },
+                      "history": [
+                        [
+                          "edit_safe",
+                          "none"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.8249999999999998,
+                    "selected_terminal_hypothesis": "safe"
+                  },
+                  "obs_B": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.3,
+                        "B": 0.7
+                      },
+                      "history": [
+                        [
+                          "edit_safe",
+                          "none"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.8249999999999998,
+                    "selected_terminal_hypothesis": "safe"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "q_pair",
+            "terminal_fallback": false,
+            "branch_value": 0.8249999999999998,
+            "fallback_terminal_hypothesis": null
+          }
+        }
+      },
+      "q_pair": {
+        "first_action": "q_pair",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "obs_A": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.7,
+                "B": 0.3
+              },
+              "history": [
+                [
+                  "q_pair",
+                  "obs_A"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "edit_A",
+              "edit_B"
+            ],
+            "second_action_values": {
+              "edit_A": 0.9,
+              "edit_B": 0.9
+            },
+            "second_action_diagnostics": {
+              "edit_A": {
+                "value": 0.9,
+                "cost": 1,
+                "observation_branches": {
+                  "failure": {
+                    "probability": 0.34,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.20588235294117643,
+                        "B": 0.7941176470588235
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ],
+                        [
+                          "edit_A",
+                          "failure"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7941176470588235,
+                    "selected_terminal_hypothesis": "edit_B"
+                  },
+                  "success": {
+                    "probability": 0.66,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.9545454545454545,
+                        "B": 0.04545454545454545
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ],
+                        [
+                          "edit_A",
+                          "success"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.9545454545454545,
+                    "selected_terminal_hypothesis": "edit_A"
+                  }
+                }
+              },
+              "edit_B": {
+                "value": 0.9,
+                "cost": 1,
+                "observation_branches": {
+                  "failure": {
+                    "probability": 0.66,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.9545454545454545,
+                        "B": 0.04545454545454545
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ],
+                        [
+                          "edit_B",
+                          "failure"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.9545454545454545,
+                    "selected_terminal_hypothesis": "edit_A"
+                  },
+                  "success": {
+                    "probability": 0.34,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.20588235294117643,
+                        "B": 0.7941176470588235
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ],
+                        [
+                          "edit_B",
+                          "success"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7941176470588235,
+                    "selected_terminal_hypothesis": "edit_B"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "edit_A",
+            "terminal_fallback": false,
+            "branch_value": 0.9,
+            "fallback_terminal_hypothesis": null
+          },
+          "obs_B": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.3,
+                "B": 0.7
+              },
+              "history": [
+                [
+                  "q_pair",
+                  "obs_B"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "edit_A",
+              "edit_B"
+            ],
+            "second_action_values": {
+              "edit_A": 0.9,
+              "edit_B": 0.9
+            },
+            "second_action_diagnostics": {
+              "edit_A": {
+                "value": 0.9,
+                "cost": 1,
+                "observation_branches": {
+                  "failure": {
+                    "probability": 0.66,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.04545454545454545,
+                        "B": 0.9545454545454545
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ],
+                        [
+                          "edit_A",
+                          "failure"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.9545454545454545,
+                    "selected_terminal_hypothesis": "edit_B"
+                  },
+                  "success": {
+                    "probability": 0.34,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7941176470588235,
+                        "B": 0.20588235294117643
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ],
+                        [
+                          "edit_A",
+                          "success"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7941176470588235,
+                    "selected_terminal_hypothesis": "edit_A"
+                  }
+                }
+              },
+              "edit_B": {
+                "value": 0.9,
+                "cost": 1,
+                "observation_branches": {
+                  "failure": {
+                    "probability": 0.34,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7941176470588235,
+                        "B": 0.20588235294117643
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ],
+                        [
+                          "edit_B",
+                          "failure"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7941176470588235,
+                    "selected_terminal_hypothesis": "edit_A"
+                  },
+                  "success": {
+                    "probability": 0.66,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.04545454545454545,
+                        "B": 0.9545454545454545
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ],
+                        [
+                          "edit_B",
+                          "success"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.9545454545454545,
+                    "selected_terminal_hypothesis": "edit_B"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "edit_A",
+            "terminal_fallback": false,
+            "branch_value": 0.9,
+            "fallback_terminal_hypothesis": null
+          }
+        }
+      }
+    },
+    "action_traces": {
+      "edit_A": {
+        "first_action": "edit_A",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "failure": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_A",
+                  "failure"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "q_pair"
+            ],
+            "second_action_values": {
+              "q_pair": 0.5
+            },
+            "second_action_diagnostics": {
+              "q_pair": {
+                "value": 0.5,
+                "cost": 1,
+                "observation_branches": {
+                  "obs_A": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7,
+                        "B": 0.3
+                      },
+                      "history": [
+                        [
+                          "edit_A",
+                          "failure"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7,
+                    "selected_terminal_hypothesis": "edit_A"
+                  },
+                  "obs_B": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.3,
+                        "B": 0.7
+                      },
+                      "history": [
+                        [
+                          "edit_A",
+                          "failure"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.3,
+                    "selected_terminal_hypothesis": "edit_A"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "q_pair",
+            "terminal_fallback": false,
+            "branch_value": 0.5,
+            "fallback_terminal_hypothesis": null
+          },
+          "success": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_A",
+                  "success"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "q_pair"
+            ],
+            "second_action_values": {
+              "q_pair": 0.5
+            },
+            "second_action_diagnostics": {
+              "q_pair": {
+                "value": 0.5,
+                "cost": 1,
+                "observation_branches": {
+                  "obs_A": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7,
+                        "B": 0.3
+                      },
+                      "history": [
+                        [
+                          "edit_A",
+                          "success"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7,
+                    "selected_terminal_hypothesis": "edit_A"
+                  },
+                  "obs_B": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.3,
+                        "B": 0.7
+                      },
+                      "history": [
+                        [
+                          "edit_A",
+                          "success"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.3,
+                    "selected_terminal_hypothesis": "edit_A"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "q_pair",
+            "terminal_fallback": false,
+            "branch_value": 0.5,
+            "fallback_terminal_hypothesis": null
+          }
+        }
+      },
+      "edit_B": {
+        "first_action": "edit_B",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "failure": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_B",
+                  "failure"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "q_pair"
+            ],
+            "second_action_values": {
+              "q_pair": 0.5
+            },
+            "second_action_diagnostics": {
+              "q_pair": {
+                "value": 0.5,
+                "cost": 1,
+                "observation_branches": {
+                  "obs_A": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7,
+                        "B": 0.3
+                      },
+                      "history": [
+                        [
+                          "edit_B",
+                          "failure"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.3,
+                    "selected_terminal_hypothesis": "edit_B"
+                  },
+                  "obs_B": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.3,
+                        "B": 0.7
+                      },
+                      "history": [
+                        [
+                          "edit_B",
+                          "failure"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7,
+                    "selected_terminal_hypothesis": "edit_B"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "q_pair",
+            "terminal_fallback": false,
+            "branch_value": 0.5,
+            "fallback_terminal_hypothesis": null
+          },
+          "success": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_B",
+                  "success"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "q_pair"
+            ],
+            "second_action_values": {
+              "q_pair": 0.5
+            },
+            "second_action_diagnostics": {
+              "q_pair": {
+                "value": 0.5,
+                "cost": 1,
+                "observation_branches": {
+                  "obs_A": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7,
+                        "B": 0.3
+                      },
+                      "history": [
+                        [
+                          "edit_B",
+                          "success"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.3,
+                    "selected_terminal_hypothesis": "edit_B"
+                  },
+                  "obs_B": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.3,
+                        "B": 0.7
+                      },
+                      "history": [
+                        [
+                          "edit_B",
+                          "success"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7,
+                    "selected_terminal_hypothesis": "edit_B"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "q_pair",
+            "terminal_fallback": false,
+            "branch_value": 0.5,
+            "fallback_terminal_hypothesis": null
+          }
+        }
+      },
+      "edit_safe": {
+        "first_action": "edit_safe",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "none": {
+            "probability": 1.0,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.5,
+                "B": 0.5
+              },
+              "history": [
+                [
+                  "edit_safe",
+                  "none"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "q_pair"
+            ],
+            "second_action_values": {
+              "q_pair": 0.8249999999999998
+            },
+            "second_action_diagnostics": {
+              "q_pair": {
+                "value": 0.8249999999999998,
+                "cost": 1,
+                "observation_branches": {
+                  "obs_A": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7,
+                        "B": 0.3
+                      },
+                      "history": [
+                        [
+                          "edit_safe",
+                          "none"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.8249999999999998,
+                    "selected_terminal_hypothesis": "safe"
+                  },
+                  "obs_B": {
+                    "probability": 0.5,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.3,
+                        "B": 0.7
+                      },
+                      "history": [
+                        [
+                          "edit_safe",
+                          "none"
+                        ],
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.8249999999999998,
+                    "selected_terminal_hypothesis": "safe"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "q_pair",
+            "terminal_fallback": false,
+            "branch_value": 0.8249999999999998,
+            "fallback_terminal_hypothesis": null
+          }
+        }
+      },
+      "q_pair": {
+        "first_action": "q_pair",
+        "first_action_cost": 1,
+        "remaining_budget": 2,
+        "first_observation_branches": {
+          "obs_A": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.7,
+                "B": 0.3
+              },
+              "history": [
+                [
+                  "q_pair",
+                  "obs_A"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "edit_A",
+              "edit_B"
+            ],
+            "second_action_values": {
+              "edit_A": 0.9,
+              "edit_B": 0.9
+            },
+            "second_action_diagnostics": {
+              "edit_A": {
+                "value": 0.9,
+                "cost": 1,
+                "observation_branches": {
+                  "failure": {
+                    "probability": 0.34,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.20588235294117643,
+                        "B": 0.7941176470588235
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ],
+                        [
+                          "edit_A",
+                          "failure"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7941176470588235,
+                    "selected_terminal_hypothesis": "edit_B"
+                  },
+                  "success": {
+                    "probability": 0.66,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.9545454545454545,
+                        "B": 0.04545454545454545
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ],
+                        [
+                          "edit_A",
+                          "success"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.9545454545454545,
+                    "selected_terminal_hypothesis": "edit_A"
+                  }
+                }
+              },
+              "edit_B": {
+                "value": 0.9,
+                "cost": 1,
+                "observation_branches": {
+                  "failure": {
+                    "probability": 0.66,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.9545454545454545,
+                        "B": 0.04545454545454545
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ],
+                        [
+                          "edit_B",
+                          "failure"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.9545454545454545,
+                    "selected_terminal_hypothesis": "edit_A"
+                  },
+                  "success": {
+                    "probability": 0.34,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.20588235294117643,
+                        "B": 0.7941176470588235
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_A"
+                        ],
+                        [
+                          "edit_B",
+                          "success"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7941176470588235,
+                    "selected_terminal_hypothesis": "edit_B"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "edit_A",
+            "terminal_fallback": false,
+            "branch_value": 0.9,
+            "fallback_terminal_hypothesis": null
+          },
+          "obs_B": {
+            "probability": 0.5,
+            "posterior": {
+              "state_probabilities": {
+                "A": 0.3,
+                "B": 0.7
+              },
+              "history": [
+                [
+                  "q_pair",
+                  "obs_B"
+                ]
+              ]
+            },
+            "remaining_budget": 1,
+            "feasible_second_actions": [
+              "edit_A",
+              "edit_B"
+            ],
+            "second_action_values": {
+              "edit_A": 0.9,
+              "edit_B": 0.9
+            },
+            "second_action_diagnostics": {
+              "edit_A": {
+                "value": 0.9,
+                "cost": 1,
+                "observation_branches": {
+                  "failure": {
+                    "probability": 0.66,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.04545454545454545,
+                        "B": 0.9545454545454545
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ],
+                        [
+                          "edit_A",
+                          "failure"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.9545454545454545,
+                    "selected_terminal_hypothesis": "edit_B"
+                  },
+                  "success": {
+                    "probability": 0.34,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7941176470588235,
+                        "B": 0.20588235294117643
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ],
+                        [
+                          "edit_A",
+                          "success"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7941176470588235,
+                    "selected_terminal_hypothesis": "edit_A"
+                  }
+                }
+              },
+              "edit_B": {
+                "value": 0.9,
+                "cost": 1,
+                "observation_branches": {
+                  "failure": {
+                    "probability": 0.34,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.7941176470588235,
+                        "B": 0.20588235294117643
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ],
+                        [
+                          "edit_B",
+                          "failure"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.7941176470588235,
+                    "selected_terminal_hypothesis": "edit_A"
+                  },
+                  "success": {
+                    "probability": 0.66,
+                    "posterior": {
+                      "state_probabilities": {
+                        "A": 0.04545454545454545,
+                        "B": 0.9545454545454545
+                      },
+                      "history": [
+                        [
+                          "q_pair",
+                          "obs_B"
+                        ],
+                        [
+                          "edit_B",
+                          "success"
+                        ]
+                      ]
+                    },
+                    "terminal_value": 0.9545454545454545,
+                    "selected_terminal_hypothesis": "edit_B"
+                  }
+                }
+              }
+            },
+            "selected_second_action": "edit_A",
+            "terminal_fallback": false,
+            "branch_value": 0.9,
+            "fallback_terminal_hypothesis": null
+          }
+        }
+      }
+    }
+  }
+}

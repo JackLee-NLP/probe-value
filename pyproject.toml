@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "probe-then-edit-v3"
+version = "0.3.1"
+description = "Matched-counterfactual evaluation of information-sensitive LLM adaptation"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "numpy==2.4.6",
+  "scipy==1.17.1",
+  "PyYAML==6.0.3",
+  "pydantic==2.14.2",
+  "requests==2.34.2",
+  "absl-py==2.5.1",
+  "langdetect==1.0.9",
+  "nltk==3.10.4",
+  "immutabledict==4.3.1",
+  "emoji==2.16.0",
+  "syllapy==0.8.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

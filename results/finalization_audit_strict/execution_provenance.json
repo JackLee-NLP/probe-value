@@ -1,0 +1,80 @@
+{
+  "status": "INVALID",
+  "fresh_api_responses": true,
+  "cache_path": null,
+  "cross_run_cache_reuse": false,
+  "cases": [
+    {
+      "case": "A",
+      "model": "openai/gpt-4o-mini",
+      "cache_path": null,
+      "fresh_api_responses": true,
+      "cross_run_cache_reuse": false,
+      "shared_burn_in_within_pair": true,
+      "source_hashes": {
+        "protocol.yaml": "eeeccfd735c23316f981b2d37edf475898de8811d374ad5655a8cee95151f40a",
+        "scripts/run_threshold_check.py": "7fd0d850cf107e7f5ef1c5d3fa74aa16057335c62b870995576c321b7ff9b9be",
+        "scripts/run_strict_finalization_audit.py": "8f7ce7eeb6cab05744cbda6e2a1e9cff0a13946aabb20167ba07d15ea453785d",
+        "src/probe_then_edit/episode.py": "7df225d15d8b301fefb3e18e7daf42d8d625c49646e760402223eef2a40e657f",
+        "src/probe_then_edit/finalization.py": "1596e20e198fbfb9833cd1e0e577ce1a08bded322a1a1f6b11750cb3c72000a5",
+        "src/probe_then_edit/strict_finalization.py": "db49c35be67782cd8d519d01348d595d4a17ecaf8e40fe6af5ae350585475f44",
+        "src/probe_then_edit/policies.py": "a1ffabc421e7b02a1e24a27dc5f955019202fdcb75e78553246bfb5c032f83a1",
+        "src/probe_then_edit/planner.py": "b521a5ddff13237f54be5afaef2e07323eddd349cc117a2034d34a3a962a5bce",
+        "src/probe_then_edit/belief.py": "98a899cecca266cab1978ccfcd6eae4dfe57e271fa86bfcd7a20510ad3b28b83",
+        "src/probe_then_edit/selection.py": "425b4b5367111f8f732608dd69435a6adcb48e6a02aac8530ff200c863890eb6",
+        "src/probe_then_edit/shortlist.py": "d36bbff3d6ada6c2468de2a32d5407446836422ac13717820289d5a23b04faef",
+        "adapters/api_model_patch.py": "29958f91c03aa8b506e04a4940417110de78e3bfef39d8cb514b0aefcb39b723",
+        "adapters/data_loader.py": "4a395a05ff88c30fd5d08df57f4dba749cf961d1838ff913c07aaac94404a595"
+      },
+      "threshold_results_sha256": "3bea6cd9b1e91af8e9bd1924a59a060d2f691d5cc79b7ed5c351a7a8d757b585"
+    },
+    {
+      "case": "B",
+      "model": "openai/gpt-4o-mini",
+      "cache_path": null,
+      "fresh_api_responses": true,
+      "cross_run_cache_reuse": false,
+      "shared_burn_in_within_pair": true,
+      "source_hashes": {
+        "protocol.yaml": "eeeccfd735c23316f981b2d37edf475898de8811d374ad5655a8cee95151f40a",
+        "scripts/run_threshold_check.py": "7fd0d850cf107e7f5ef1c5d3fa74aa16057335c62b870995576c321b7ff9b9be",
+        "scripts/run_strict_finalization_audit.py": "8f7ce7eeb6cab05744cbda6e2a1e9cff0a13946aabb20167ba07d15ea453785d",
+        "src/probe_then_edit/episode.py": "7df225d15d8b301fefb3e18e7daf42d8d625c49646e760402223eef2a40e657f",
+        "src/probe_then_edit/finalization.py": "1596e20e198fbfb9833cd1e0e577ce1a08bded322a1a1f6b11750cb3c72000a5",
+        "src/probe_then_edit/strict_finalization.py": "db49c35be67782cd8d519d01348d595d4a17ecaf8e40fe6af5ae350585475f44",
+        "src/probe_then_edit/policies.py": "a1ffabc421e7b02a1e24a27dc5f955019202fdcb75e78553246bfb5c032f83a1",
+        "src/probe_then_edit/planner.py": "b521a5ddff13237f54be5afaef2e07323eddd349cc117a2034d34a3a962a5bce",
+        "src/probe_then_edit/belief.py": "98a899cecca266cab1978ccfcd6eae4dfe57e271fa86bfcd7a20510ad3b28b83",
+        "src/probe_then_edit/selection.py": "425b4b5367111f8f732608dd69435a6adcb48e6a02aac8530ff200c863890eb6",
+        "src/probe_then_edit/shortlist.py": "d36bbff3d6ada6c2468de2a32d5407446836422ac13717820289d5a23b04faef",
+        "adapters/api_model_patch.py": "29958f91c03aa8b506e04a4940417110de78e3bfef39d8cb514b0aefcb39b723",
+        "adapters/data_loader.py": "4a395a05ff88c30fd5d08df57f4dba749cf961d1838ff913c07aaac94404a595"
+      },
+      "threshold_results_sha256": "4b04b8808598eea9066e77b16a73390d4bef9bbd6e0fb0459db2c211fbf562a5"
+    },
+    {
+      "case": "C",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "cache_path": null,
+      "fresh_api_responses": true,
+      "cross_run_cache_reuse": false,
+      "shared_burn_in_within_pair": true,
+      "source_hashes": {
+        "protocol.yaml": "eeeccfd735c23316f981b2d37edf475898de8811d374ad5655a8cee95151f40a",
+        "scripts/run_threshold_check.py": "7fd0d850cf107e7f5ef1c5d3fa74aa16057335c62b870995576c321b7ff9b9be",
+        "scripts/run_strict_finalization_audit.py": "8f7ce7eeb6cab05744cbda6e2a1e9cff0a13946aabb20167ba07d15ea453785d",
+        "src/probe_then_edit/episode.py": "7df225d15d8b301fefb3e18e7daf42d8d625c49646e760402223eef2a40e657f",
+        "src/probe_then_edit/finalization.py": "1596e20e198fbfb9833cd1e0e577ce1a08bded322a1a1f6b11750cb3c72000a5",
+        "src/probe_then_edit/strict_finalization.py": "db49c35be67782cd8d519d01348d595d4a17ecaf8e40fe6af5ae350585475f44",
+        "src/probe_then_edit/policies.py": "a1ffabc421e7b02a1e24a27dc5f955019202fdcb75e78553246bfb5c032f83a1",
+        "src/probe_then_edit/planner.py": "b521a5ddff13237f54be5afaef2e07323eddd349cc117a2034d34a3a962a5bce",
+        "src/probe_then_edit/belief.py": "98a899cecca266cab1978ccfcd6eae4dfe57e271fa86bfcd7a20510ad3b28b83",
+        "src/probe_then_edit/selection.py": "425b4b5367111f8f732608dd69435a6adcb48e6a02aac8530ff200c863890eb6",
+        "src/probe_then_edit/shortlist.py": "d36bbff3d6ada6c2468de2a32d5407446836422ac13717820289d5a23b04faef",
+        "adapters/api_model_patch.py": "29958f91c03aa8b506e04a4940417110de78e3bfef39d8cb514b0aefcb39b723",
+        "adapters/data_loader.py": "4a395a05ff88c30fd5d08df57f4dba749cf961d1838ff913c07aaac94404a595"
+      },
+      "threshold_results_sha256": "37ad42f496575ddeb89a03d139a818e702792071123d6676879db351bc59ea71"
+    }
+  ]
+}
